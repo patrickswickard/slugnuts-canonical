@@ -1,0 +1,2661 @@
+{
+  "schema_version": 1,
+  "created_utc": "2026-12-13T17:34:30.327317+00:00",
+  "description": "Source inventory for the Showroom Lugnuts canonical archive.",
+  "inventory_csv": "/home/swickape/slugnuts-archive-inventory.csv",
+  "source_roots": {
+    "raw": "/home/swickape/usbstick/Documents2/serverstuff/slugnuts/playlists/raw",
+    "recovered": "/home/swickape/usbstick/Documents2/serverstuff/slugnuts/playlists",
+    "git": "/home/swickape/projects/github/patrickswickard.github.io/slugnuts"
+  },
+  "source_files": [
+    {
+      "collection": "raw",
+      "path": "10705",
+      "embedded_date": "2005-01-07",
+      "bytes": 1210,
+      "sha256": "1834131de7d4ee75ecf8143dd2daf2b56f26ab20fcf196d359abee58ba437da9",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "11405",
+      "embedded_date": "2005-01-14",
+      "bytes": 1742,
+      "sha256": "f9e9392bfb1eaffd556932897ff728cf69813d86f21a318be6cfd0b53c2d3c4e",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "12105",
+      "embedded_date": "2005-01-21",
+      "bytes": 1371,
+      "sha256": "f712c4fb1550d6daf630b39f6ce96a7ed74c5e8003767d06b0cb62f5374554ba",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "121704",
+      "embedded_date": "2004-12-17",
+      "bytes": 1863,
+      "sha256": "1f878095393cd4524809805a0e96db997491e12ddc3819ecb43030d80cafb829",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "12805",
+      "embedded_date": "2005-01-28",
+      "bytes": 1844,
+      "sha256": "c6e3131574b3d72727b7da429fc35dc82ef55f242d5ad0d2a3b1cc4381fc4f4c",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "2405",
+      "embedded_date": "2005-02-04",
+      "bytes": 1520,
+      "sha256": "e4ef9043f689fdd0c1abdb754063674c8768cc23b2a18592331b9f9e234157d9",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "3405",
+      "embedded_date": "2005-03-04",
+      "bytes": 1707,
+      "sha256": "c76fad0d870349ddae191eb4c440b4a3218db7cfd5ea97e5a025939d6e3b54d2",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "4805",
+      "embedded_date": "2005-04-08",
+      "bytes": 1721,
+      "sha256": "daedeec9c108b9d70ece9b9d158aa364fdfebb7917bece0f34f65ef72319a7fb",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "5605",
+      "embedded_date": "2005-05-06",
+      "bytes": 1740,
+      "sha256": "24c2cc91803dcda21a1d56d6519270828d429398c79c8fc6e417028060791648",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/116",
+      "embedded_date": "2004-01-16",
+      "bytes": 1823,
+      "sha256": "4831287d7c5ae4bba05f62d173a3813d16c1f0af4774153585ff8df0e5a47c55",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/123",
+      "embedded_date": "2004-01-23",
+      "bytes": 2047,
+      "sha256": "b4cdabdc4056c4c5210b0c5a448dd895c18c71582c4b0f06d8f063c0dccf0305",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/130",
+      "embedded_date": "2004-01-30",
+      "bytes": 1881,
+      "sha256": "e167b933f70301a50aa78b99253f30388c3899e0d6c9e29a55e2beace753359c",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/213",
+      "embedded_date": "2004-02-13",
+      "bytes": 2322,
+      "sha256": "e4826b08f829ed953a03c479d3522af1e441ab2850c97e6b51cd0ad05e427c82",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/220",
+      "embedded_date": "2004-02-20",
+      "bytes": 1995,
+      "sha256": "9c2625c2acbeb8522e09de420bb21687dd4f3e7a103bc55aea8d13bfe78e83af",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/22704",
+      "embedded_date": "2004-02-27",
+      "bytes": 1883,
+      "sha256": "1a4061c9ac2c8d9c56ddef6bac33f912f1c61deab6e3648e48d2c5eadbced658",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/27",
+      "embedded_date": "2004-02-07",
+      "bytes": 2121,
+      "sha256": "edce04f1357ff2c43f4c0acf10d1a4a01aae15dd430af590e396df3f012b25d6",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/31204",
+      "embedded_date": "2004-03-12",
+      "bytes": 1789,
+      "sha256": "bea5826284b4fd45c5b761f3df079306c9d06ae336fa319ae06784cadd81f3f8",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/31904",
+      "embedded_date": "2004-03-19",
+      "bytes": 1937,
+      "sha256": "657619685a44f547103d22a74c8b04e1e72c304fb12c473fdb68a27e9f0b5b87",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/31904]",
+      "embedded_date": "2004-03-19",
+      "bytes": 629,
+      "sha256": "7a24d43acb0cdc4583afd96fb087649c9f7420e86a6900df019e96d3d0610ab3",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/32604",
+      "embedded_date": "2004-03-26",
+      "bytes": 1867,
+      "sha256": "502ea1963ac118cf16eab0f0103a9d64e7f331449f369c6996d0be250c9063ca",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/3504",
+      "embedded_date": "2004-03-05",
+      "bytes": 1954,
+      "sha256": "1da74af96e86759a8bd986b436e5d028bd16823d7f653b558a9732ee3d37cdc1",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/41103",
+      "embedded_date": "2003-04-11",
+      "bytes": 1942,
+      "sha256": "a6baeaa874536410cee64b07c837df32da38b86c65aaf339fa979a18429cc642",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/41604",
+      "embedded_date": "2004-04-16",
+      "bytes": 1933,
+      "sha256": "2c742a60def9e342b1babf6c3ae7f3095413aef8771c61defbbc4d3064663f29",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/4204",
+      "embedded_date": "2004-04-02",
+      "bytes": 1852,
+      "sha256": "788ca2a184bf38f08d8bbd16c9c90783ec5bcd958f6c65977fc992def5001255",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/42304",
+      "embedded_date": "2004-04-23",
+      "bytes": 1828,
+      "sha256": "24016883a98a522559a7702d2fe43c1744c3d46921f26e20524a5e16a944f44a",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/42503",
+      "embedded_date": "2003-04-25",
+      "bytes": 1619,
+      "sha256": "ece584ef5ac19f0d832336c2e87880d0df019bb1550e7a2432a3bda6479b6d36",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/43004",
+      "embedded_date": "2004-04-30",
+      "bytes": 1541,
+      "sha256": "030f1bc127630b70229fd62691f85337c259c0e1743a2a9a48d42aa93c30942e",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/4904",
+      "embedded_date": "2004-04-09",
+      "bytes": 1897,
+      "sha256": "cbb926c41ce3220c5570359d28af08e118594ccd0871acbd9c5c7f6c53ea9d65",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/50903",
+      "embedded_date": "2003-05-09",
+      "bytes": 1616,
+      "sha256": "1d38792baceea18b7f44481167f87aa7b8257b8ecbcaa2930bcf95a1ce03e670",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/51404",
+      "embedded_date": "2004-05-14",
+      "bytes": 1933,
+      "sha256": "7dfb1ef5f6266069a402df59deed8446fe8b809818e2af4763cdc2ce2251f844",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/52104",
+      "embedded_date": "2004-05-21",
+      "bytes": 1650,
+      "sha256": "a5a04d59eeba293e366fd86561b3297ad37b576e468dee20aa37ab6d25068025",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/52305",
+      "embedded_date": "2003-05-23",
+      "bytes": 1771,
+      "sha256": "863dab01564b8aa11a5b472ce9f384e5292dda456b1c1d6b4ebf1fbfaf0f668e",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/52804",
+      "embedded_date": "2004-05-28",
+      "bytes": 1760,
+      "sha256": "9e3fe7ba4584761cfa542f554202ee3f53b1f1742a2b212c4164432274b8d8b7",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/53003",
+      "embedded_date": "2003-05-30",
+      "bytes": 1643,
+      "sha256": "efbdb86fcbeb706859329034cd5a1da730f97d16aa9dcc93d846c7fe96f7926e",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/5704",
+      "embedded_date": "2004-05-07",
+      "bytes": 1809,
+      "sha256": "31ecca79fb45e55327093f43e0cf6701a93294b91b059a21ad97086168f4ef29",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/613",
+      "embedded_date": "2003-06-13",
+      "bytes": 1960,
+      "sha256": "12ed5f396d66eb9108c2990577f42b0bf756c12b83e0f563f107cbd70c9cdcfe",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/62003",
+      "embedded_date": "2003-06-20",
+      "bytes": 1750,
+      "sha256": "72a85d0ec0c33bc3aef6c842044d9680226283afda4ddafdbaaf3a127d5bfba3",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/62703",
+      "embedded_date": "2003-06-27",
+      "bytes": 2203,
+      "sha256": "26342211a788b9140b1d267cded43616593dd04d6db59f3cd795d54ea2fb42eb",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/6404",
+      "embedded_date": "2004-06-04",
+      "bytes": 1747,
+      "sha256": "6a7f3d29761a0c4018b96c47b43b6dccbd4283ddc9e121e3d778d943a92b1a1e",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/6603",
+      "embedded_date": "2003-06-06",
+      "bytes": 1542,
+      "sha256": "ce6d21a9eacb2ec56cb960b373e545ad4ca81be22be7163cd33ea6c7bc1fef41",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/70403",
+      "embedded_date": "2003-07-04",
+      "bytes": 1987,
+      "sha256": "232dd6b38327ff26d618d1dc5aaa25ef30405783f1a99bf7d6407bd4e5e42b30",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/71103",
+      "embedded_date": "2003-07-11",
+      "bytes": 1907,
+      "sha256": "e9dad07e3df0da1791f1e33eec1133ecf2af9ed1668ff0824dc6f8721b892955",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/71803",
+      "embedded_date": "2003-07-18",
+      "bytes": 2025,
+      "sha256": "135c35cc4cb3e4c7c473f08b115fe7a62f1b1c5fdead6d42db2903032bbeaa20",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/72503",
+      "embedded_date": "2003-07-25",
+      "bytes": 2154,
+      "sha256": "508c913b172fe69a8f2b09518a4088a4d1f6dc638910bb76728bbc92185bea90",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/8103",
+      "embedded_date": "2003-08-01",
+      "bytes": 1785,
+      "sha256": "e5ce35fb7bc56379e57678235ecfdf12d162f40e88add20bbbfbe85aca84f05b",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/81503",
+      "embedded_date": "2003-08-15",
+      "bytes": 2063,
+      "sha256": "47f5c53321633d7ea758eb44e1d5fcc16106c071d01f79819b960efeaef65af2",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/82203",
+      "embedded_date": "2003-08-22",
+      "bytes": 1674,
+      "sha256": "ffcf43583e97f0436a018ce9c46f608ab156600fad6c81f2834b60c074471a58",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/82903",
+      "embedded_date": "2003-08-29",
+      "bytes": 1691,
+      "sha256": "8919c1464b8ac7216bc8f5e5c90b32113e9b41111d479aa31ee80f76d077c944",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/8803",
+      "embedded_date": "2003-08-08",
+      "bytes": 1847,
+      "sha256": "de01ee3cf2e9462e55ee2592e5da003e2045ce5db1a99c590d7cf7d0b7559cf4",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/91203",
+      "embedded_date": "2003-09-12",
+      "bytes": 2181,
+      "sha256": "5342c405f85df4c2811806253507959ec6eefb3e9a4c416ded19a63813afdcfe",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/91903",
+      "embedded_date": "2003-09-19",
+      "bytes": 1728,
+      "sha256": "bf2529d200bafc8dcb1fea1313db7d91cd90e4831f437437cfb7852062f622a6",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/92603",
+      "embedded_date": "2003-09-26",
+      "bytes": 1783,
+      "sha256": "a29c7bafa936438825dc756094fd98aa574dbfdbd63443bb5087f1a39494391d",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/92603b",
+      "embedded_date": "2003-09-26",
+      "bytes": 2027,
+      "sha256": "c546a34ad501416ba7788bac69a75479ae6e9e138c30b019af18a7d65ad9f380",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/9503",
+      "embedded_date": "2003-09-05",
+      "bytes": 1920,
+      "sha256": "e55699d2c7942641f2f8085f2ff409d0d8701e1da8ebd0088594c9a48bd7ea0b",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/foov",
+      "embedded_date": "2000-10-13",
+      "bytes": 1337,
+      "sha256": "f3818446caec4acc942d9b0a656f101e78c2d50cf54d8c5585f9a9d0081a547d",
+      "verification": "verified"
+    },
+    {
+      "collection": "raw",
+      "path": "rawdone/fram",
+      "embedded_date": null,
+      "bytes": 505,
+      "sha256": "186be067ec40ea07ba3cc1eb667bee2ef85e944ff2eb3dffd4660c828c604c99",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-14-05.html",
+      "embedded_date": "2005-01-14",
+      "bytes": 3494,
+      "sha256": "66f93fc649c1d8238a0b88dd394b7eabd390f941fc84539d1ec4939561a9107d",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-16-04.html",
+      "embedded_date": "2004-01-16",
+      "bytes": 3651,
+      "sha256": "2dd14a33f6086c98920df81e05f397aa0f0e155ad7e8ed146b8f045801416612",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-17-03.html",
+      "embedded_date": "2003-01-17",
+      "bytes": 3460,
+      "sha256": "4ec9b99134807d29b00d064a8bf34cf320ee83581de2d8b7f481877704c50256",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-18-02.html",
+      "embedded_date": "2002-01-18",
+      "bytes": 4240,
+      "sha256": "74e15f0739ea9839ef544fd4358a4bb2ef7b62bb05528e4fcff6e69e5e2e8312",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-19-01.html",
+      "embedded_date": "2001-01-19",
+      "bytes": 4160,
+      "sha256": "92789ab9df2528fc8f42b7dd5d7cdd6ed974d934d22295ba495af322c538814a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-2-04.html",
+      "embedded_date": "2004-01-02",
+      "bytes": 3733,
+      "sha256": "7a6dcea791e9b771e34b13cc4fdaab49f8fefb51f192fed4a34f0a45f35bfff0",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-21-05.html",
+      "embedded_date": "2005-01-21",
+      "bytes": 2819,
+      "sha256": "f682418e36472509894faa9637758a45e83ce0691d597c282256a776b7d64c1d",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-23-04.html",
+      "embedded_date": "2004-01-23",
+      "bytes": 4027,
+      "sha256": "3259bee429814e33581e24a1480a98698f4ce6b428685ca1f97474823de998e4",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-28-05.html",
+      "embedded_date": "2005-01-28",
+      "bytes": 3710,
+      "sha256": "569d2c1384683ce4bdb6a0480d42ff75755391483f0f031e16a04089ba89ee48",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-3-03.html",
+      "embedded_date": "2003-01-03",
+      "bytes": 3173,
+      "sha256": "8e285ad1dd1f5e766b7262a11460871fb2ece006fd268f462ad747a88c51bd62",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-30-04.html",
+      "embedded_date": "2004-01-30",
+      "bytes": 3747,
+      "sha256": "0a0886dc45e2624e212091bb12e601e260622a01dc01544bbf921ebe0e8d1177",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-31-03.html",
+      "embedded_date": "2003-01-31",
+      "bytes": 3721,
+      "sha256": "f116e1897199162cffa4a3d1ef2686bde56a1a03ba25fe066f7143628b658fde",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-4-02.html",
+      "embedded_date": "2002-01-04",
+      "bytes": 3730,
+      "sha256": "77f3c3a345e001c04ea84599100240e20b28a60380a5c3db5e8311c592c28d37",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-5-01.html",
+      "embedded_date": "2001-01-05",
+      "bytes": 3742,
+      "sha256": "1f813533871266f3b9905d14c896b55bf36b3de10a623ef41b14d226374fc51a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-7-05.html",
+      "embedded_date": "2005-01-07",
+      "bytes": 2619,
+      "sha256": "cb1a412e20428648e03171e53e26f5bdb7b92a51491fe237ebc233460f75989e",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist1-9-04.html",
+      "embedded_date": "2004-01-09",
+      "bytes": 4000,
+      "sha256": "bfb195d7678a81bed066355ac07147defddb9a52c07bf1b63b06a68b14a1fcbe",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-10-03.html",
+      "embedded_date": "2003-10-10",
+      "bytes": 3706,
+      "sha256": "ad7145f932161a6c2bd1b6987ba03765dfc33f0db166580bbb6f85cb598624ab",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-11-02.html",
+      "embedded_date": "2002-10-11",
+      "bytes": 3226,
+      "sha256": "af10ef3a77cf6ac494239ff39e5ef75adf1ef81ed60d1a5c54fe0f82d01b6502",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-13-00.html",
+      "embedded_date": "2000-10-13",
+      "bytes": 4325,
+      "sha256": "7685bad04d5d416eb9537cad6ed961f24d9d666fe7fb8f07347e75be100facdf",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-13-01.html",
+      "embedded_date": "2001-10-13",
+      "bytes": 803,
+      "sha256": "1c6a14c36596d5a68f3f42dd3e15dfd66408cd3d62bea41036f3e9dbe001bd90",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-17-03.html",
+      "embedded_date": "2003-10-17",
+      "bytes": 3847,
+      "sha256": "c6aa02cdfa1ca09cbfa9236eb914ed011d9645535a34748cef5289e2235e1315",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-18-00.html",
+      "embedded_date": "2000-10-18",
+      "bytes": 3368,
+      "sha256": "92052eab0a68b0e7600447a8ccbc3829f615adb1eaac7bd0286272ab4b30d7d4",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-19-01.html",
+      "embedded_date": "2001-10-19",
+      "bytes": 4023,
+      "sha256": "d5d4e5e9504e5c84fa2570b8e9a60b3059e714ef67166e1ff8447eed557b671c",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-24-03.html",
+      "embedded_date": "2003-10-24",
+      "bytes": 3491,
+      "sha256": "3daff06cf112039522801a2ca8d4f0a454da34b7547e75956d72b6dba94ec7a6",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-25-02.html",
+      "embedded_date": "2002-10-25",
+      "bytes": 3362,
+      "sha256": "3a91735edbafc4fde3bdbed9d64211725bc0bc21a91fead08fa0b3533a7752a1",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-27-00.html",
+      "embedded_date": "2000-10-27",
+      "bytes": 4083,
+      "sha256": "c8a268bf05014e8dfc6aa077dc6bd516783ea0c6f129422e51a0a582a70d521a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist10-3-03.html",
+      "embedded_date": "2003-10-03",
+      "bytes": 3303,
+      "sha256": "e608f26243c8b99c211e527febc97fef6963a23622795d1a28f46c9ec0b838a2",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-02-01.html",
+      "embedded_date": "2001-11-02",
+      "bytes": 3415,
+      "sha256": "c9b43b77d8f6bf7d19561ffd2846ef58c4b39ad29a4376c7cdec6482d4a52b7d",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-1-02.html",
+      "embedded_date": "2002-11-01",
+      "bytes": 3368,
+      "sha256": "57e9c15978f080ca1675a0e2d1f59849b2c6867d48e9b4346516083f5b7854ba",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-10-00.html",
+      "embedded_date": "2001-11-10",
+      "bytes": 4419,
+      "sha256": "f333e630f6d6397a84d9f5f641b0794f3d88e933abdbd07fdb07297e4782d2e6",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-14-03.html",
+      "embedded_date": "2003-11-14",
+      "bytes": 4217,
+      "sha256": "9fc66e70c1790bc8326fa0e2db55ac5edb8d985af8849f80e8542c78a2d14a93",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-15-02.html",
+      "embedded_date": "2002-11-15",
+      "bytes": 3333,
+      "sha256": "f243acf65491ef5b9cc77d0d000e2027c37e3db786ab73d6fbdefcf6814c7da0",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-19-02.html",
+      "embedded_date": "2002-11-19",
+      "bytes": 3583,
+      "sha256": "b3e278b152f0909b1151cf3005310ccccd3281732127e9a8e429d6e92645d97d",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-21-03.html",
+      "embedded_date": "2003-11-21",
+      "bytes": 3967,
+      "sha256": "d7e11dac1ae3c556001f3e4b8f9f7799ffc23c5ea28401d2334a0a9affdf9a85",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-22-02.html",
+      "embedded_date": "2002-11-22",
+      "bytes": 3681,
+      "sha256": "ce088d81540dda0694450d6e181c0fd1eae7e0aeb880b4561d6d11b256e1b4f3",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-24-00.html",
+      "embedded_date": "2000-11-24",
+      "bytes": 3468,
+      "sha256": "3763b7fb3577680429a7280c75eda015678b45217676b0f06998500aa9e165b1",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-28-03.html",
+      "embedded_date": "2003-11-28",
+      "bytes": 3878,
+      "sha256": "8fbcad52b0f6d9dbe74d4394ce8f7cf6a7f668078e6f0bc3c1e7bb97d5c8258a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist11-7-03.html",
+      "embedded_date": "2003-11-07",
+      "bytes": 3797,
+      "sha256": "0ddcbfa440bc8d14ac5626a0fd0836c6f32f30981dab35a088f672bc8e5a29e6",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist12-1-00.html",
+      "embedded_date": "2000-12-01",
+      "bytes": 4074,
+      "sha256": "8a8a1f461da81af9b5e5e735d3fd84e88d625b24a19e9e3b1fb21335f1804525",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist12-12-03.html",
+      "embedded_date": "2003-12-12",
+      "bytes": 3940,
+      "sha256": "bf8ab26c8dab9f948f1a91ac47571dd0ccac36d441e190da70660657591eb11a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist12-15-00.html",
+      "embedded_date": "2000-12-15",
+      "bytes": 4185,
+      "sha256": "0efbd7a0dfb1367d41650733b7bf387770b59fda3208b70923d8964800fcd4e8",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist12-19-03.html",
+      "embedded_date": "2003-12-19",
+      "bytes": 3979,
+      "sha256": "a28f51c0759e7a9bcc884061bf7e1373f169ba8af2ae19a53b20c9bb6eb0decf",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist12-20-02.html",
+      "embedded_date": "2002-12-20",
+      "bytes": 3658,
+      "sha256": "e64b601a84263103a058c1318c28bfb988a0a1817d518ebfdee712f8201bedb0",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist12-21-01.html",
+      "embedded_date": "2001-12-21",
+      "bytes": 3528,
+      "sha256": "f8ef39e74847e63c1494ccdcff8d1789d8ebd74643f70f8c666960b4271cf394",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist12-5-03.html",
+      "embedded_date": "2003-12-05",
+      "bytes": 4382,
+      "sha256": "1eae1cee748088a1bf3f1a258fcc2b37c330610f41b7f1f80a2c705dc060212b",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist12-6-02.html",
+      "embedded_date": "2002-12-06",
+      "bytes": 3943,
+      "sha256": "4b9a1cc67b5a1286fc15a6c3d91a81987d7c9d9391f2153bccbe6f6ffcc236c9",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-1-02.html",
+      "embedded_date": "2002-02-01",
+      "bytes": 4050,
+      "sha256": "84d0b1de18f3da56f3a88a9d46650367232d63b8c0e9d890d4ece09a5a29028f",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-13-04.html",
+      "embedded_date": "2004-02-13",
+      "bytes": 4416,
+      "sha256": "f07ac0fadacb99728c13765bc640539689d1b14abdc02ba216accdc5d85099d1",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-14-03.html",
+      "embedded_date": "2003-02-14",
+      "bytes": 263,
+      "sha256": "81cec3094afa8d981c9ca5d4ca6e2342d8a6500644712352d4b7030ef5eb0856",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-15-02.html",
+      "embedded_date": "2002-02-15",
+      "bytes": 334,
+      "sha256": "c11d5e75d9c151fedd68bb208c537775c13e4a5121dda1f86fb796c79c9cc305",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-2-01.html",
+      "embedded_date": "2001-02-02",
+      "bytes": 4036,
+      "sha256": "b31009113e985ddb3ae257c7a43e54e5b608d3ae170e98f8d1e5f892a94baae3",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-20-04.html",
+      "embedded_date": "2004-02-20",
+      "bytes": 3899,
+      "sha256": "9a08a885d629980aedd2a5855f4ba224cffd1edcf662010278475e9ee06b739e",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-23-01.html",
+      "embedded_date": "2001-02-23",
+      "bytes": 3157,
+      "sha256": "430e6d8eb56b11d7a8c6728aea0f5ce1cefbee1ce35622721c99288ad7af740c",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-27-04.html",
+      "embedded_date": "2004-02-27",
+      "bytes": 3673,
+      "sha256": "667ef7f7bc55335fae18ca2c0e537cfc73db7aaeac70944f0ad0d8c8243bae4f",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-28-03.html",
+      "embedded_date": "2003-02-28",
+      "bytes": 3849,
+      "sha256": "1eff6732313f1d25a905d36edc139e727639bfda8be9bd65b9e56f60ca0e1e0f",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-6-04.html",
+      "embedded_date": "2004-02-07",
+      "bytes": 4138,
+      "sha256": "2f19aae2556b7925d05919be2bbcf65776c9975997fd49fcef63c0e5e4be9d01",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist2-9-01.html",
+      "embedded_date": "2001-02-09",
+      "bytes": 3625,
+      "sha256": "3f073217e439a332be763f5b6b77c8f83d7d810cd951d40f0ecb6773dae1d4d2",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-1-02.html",
+      "embedded_date": "2002-03-01",
+      "bytes": 3720,
+      "sha256": "f2f38a49f69e3bc883ed16f4d1edd966902ccedf11ae41f6f1bdd8cb290df79a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-12-04.html",
+      "embedded_date": "2004-03-12",
+      "bytes": 3579,
+      "sha256": "523933b69c59c78b8f9e15420fcfb9ec2733a7ff58ad27ed7bd559dfdd1f31cd",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-14-03.html",
+      "embedded_date": "2003-03-14",
+      "bytes": 3394,
+      "sha256": "f9051668a6be0137c90f39eb896684f3124a475fbc39f3f5f18e4992c8978b48",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-15-02.html",
+      "embedded_date": "2002-03-15",
+      "bytes": 3222,
+      "sha256": "1f40d1aa6db5ac862bf6b193fe93391705b67afd7ff3ac72cd312b204cfd3aa8",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-19-04.html",
+      "embedded_date": "2004-03-19",
+      "bytes": 3765,
+      "sha256": "a8c274e9e8a89f28b0f20c43d9d84ea3fed8d754537c68f9f2a683fb2efe9e6e",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-23-01.html",
+      "embedded_date": "2001-03-23",
+      "bytes": 3986,
+      "sha256": "d1dfbbd13704c2ee6366c737f15243a695c012b2313eff1d756a7ad56dc13437",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-26-04.html",
+      "embedded_date": "2004-03-26",
+      "bytes": 3733,
+      "sha256": "0ba51ed467825ebf60d30ccb38755b26689be3525f68271e390a563c689f64c8",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-28-03.html",
+      "embedded_date": "2003-03-28",
+      "bytes": 3304,
+      "sha256": "5fdad8005ac8d556969d8b1a653fda287a17435418f88c25e9b4a72de3a90cd0",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-29-02.html",
+      "embedded_date": "2002-03-29",
+      "bytes": 4569,
+      "sha256": "b2c2d1edffa037d73160da2be6f5c3dd93f03b11027094f40ad484299eae42ca",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-5-04.html",
+      "embedded_date": "2004-03-05",
+      "bytes": 3895,
+      "sha256": "0c7f737b1785d0fb04073c9d9e350ae48be91f9756fafba6ef0ae5a9476f6cb3",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist3-9-01.html",
+      "embedded_date": "2001-03-09",
+      "bytes": 4569,
+      "sha256": "1a40cdc82df1e161e6fc5977e38bd9109e38f1bedd1a483a0c4c4e74fee66450",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-11-03.html",
+      "embedded_date": "2003-04-11",
+      "bytes": 3770,
+      "sha256": "97a4de00d836cacff91ca000c5c575e899ed01e4afa28c16e9d53fb0df3a2e83",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-16-04.html",
+      "embedded_date": "2004-04-16",
+      "bytes": 3790,
+      "sha256": "b712dac2be2d19c781983408b3f98d9e1c990991195797b35a3736be350ecaf6",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-2-04.html",
+      "embedded_date": "2004-04-02",
+      "bytes": 3679,
+      "sha256": "1104feb7a17162dfc4e30f7717c5203bf6588b47ac87d424aa1191ce4674dd88",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-20-01.html",
+      "embedded_date": "2001-04-20",
+      "bytes": 3576,
+      "sha256": "1dbb7121dd15ecdaa5a477b27450d7f422cc0e934e2e7fd7675812fb486daf33",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-23-04.html",
+      "embedded_date": "2004-04-23",
+      "bytes": 3618,
+      "sha256": "6f92119e06624aa8704ee42320396f932be1e2f8acb96f45464a76bc5a607915",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-25-03.html",
+      "embedded_date": "2003-04-25",
+      "bytes": 3409,
+      "sha256": "23260eedd4c86b6b6dccbd794b1dbaac3ff3ad1205da4f013ba434661a478cbe",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-26-02.html",
+      "embedded_date": "2002-04-26",
+      "bytes": 4002,
+      "sha256": "6c70e115e2f0f146cf74b75265a8f2eb0a00b84c19096f53037b808e82339270",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-30-04.html",
+      "embedded_date": "2004-04-30",
+      "bytes": 3217,
+      "sha256": "2367791024668e0b6b8fcfae85b8341e29f2e9fe1758546318c55b2bd926c3bb",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-6-01.html",
+      "embedded_date": "2001-04-06",
+      "bytes": 3959,
+      "sha256": "2b77541d1ae7ed4d07b2b6d1d727de6a6cdd2dabe3ac256f8944e57984205fe9",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist4-9-04.html",
+      "embedded_date": "2004-04-09",
+      "bytes": 3762,
+      "sha256": "37b2d95a9444c5524a42833223b60eec78326ac9b3535f28453ba74d45646f7a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-10-02.html",
+      "embedded_date": "2002-05-10",
+      "bytes": 3592,
+      "sha256": "acecdfac2aca3c3c1014142997cd0dbea77fea371455b95664d539dfd7534009",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-14-04.html",
+      "embedded_date": "2004-05-14",
+      "bytes": 3799,
+      "sha256": "884e32c5063f4b9a39a594acdf27ed33f35a105c1d4353b260efb733a882a14c",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-18-01.html",
+      "embedded_date": "2001-05-18",
+      "bytes": 3826,
+      "sha256": "7d6b227d8fc8d1712e8fb4fa99236b47a3bd7ec5ed8c21730164d4a9d470f2da",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-21-04.html",
+      "embedded_date": "2004-05-21",
+      "bytes": 3440,
+      "sha256": "e5a863b2e5aea284dd437295295e6acd348533730acefe36f7137ad59acde4f2",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-23-03.html",
+      "embedded_date": "2003-05-23",
+      "bytes": 3637,
+      "sha256": "033fb48b97b1698ef4520546b60b5d812f1a3e8568fe2cd66f0875f246642c31",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-24-02.html",
+      "embedded_date": "2002-05-24",
+      "bytes": 3765,
+      "sha256": "7df8be516e04748b5fcef4647fe53238fcfe6d57d3763d8c90853052e4c29a27",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-28-04.html",
+      "embedded_date": "2004-05-28",
+      "bytes": 3436,
+      "sha256": "505f330120db691411d35ab0ba047def22d2abb48332e6d008b32cea924e503b",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-30-03.html",
+      "embedded_date": "2003-05-30",
+      "bytes": 3547,
+      "sha256": "9237e9224bd51c779206855e226a1210e89bf0cc0af14423c41a121abb4609bc",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-4-01.html",
+      "embedded_date": "2001-05-04",
+      "bytes": 4183,
+      "sha256": "362369ee55bbc70e29a3e97b826dd202d8bdd446e041076485954a4b1f3e80e7",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-7-04.html",
+      "embedded_date": "2004-05-07",
+      "bytes": 3712,
+      "sha256": "84b37e5deea9283e2f2c2f31a8938ae0fcc49d77e1edc08ea447bf2017854e16",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist5-9-03.html",
+      "embedded_date": "2003-05-09",
+      "bytes": 3443,
+      "sha256": "da744b25bdd6309fe47b9ab43b582cd3ea3f2ee303cac24180de4f889ec22e6a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-1-01.html",
+      "embedded_date": "2001-06-01",
+      "bytes": 4198,
+      "sha256": "94d1e5ec6945bcacb238eb51ba13ed115684edbe94ba9c947d0db7c77efc8cb7",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-11-04.html",
+      "embedded_date": "2004-06-11",
+      "bytes": 4014,
+      "sha256": "c71b0da38fbbf9fb90f45c7f7d4f8533748047cff959319b6cb1bc3f4d2404c5",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-13-03.html",
+      "embedded_date": "2003-06-13",
+      "bytes": 3864,
+      "sha256": "55a59c1e5fc2530710b1baefaaef003a2ac25289a8799213d5ae92eb3be54458",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-15-01.html",
+      "embedded_date": "2001-06-15",
+      "bytes": 4258,
+      "sha256": "33c37d1a5f312e6d8c81280a45d67b730ad1849658214932b22b97c634034116",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-18-04.html",
+      "embedded_date": "2004-06-18",
+      "bytes": 3475,
+      "sha256": "7e424e113b04686b627c7901219de104eceb5def8b5216e950c147ed75085ef3",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-20-03.html",
+      "embedded_date": "2003-06-20",
+      "bytes": 3771,
+      "sha256": "4ef45de1a12e684191f654bf805c9dda977070237e6a4d77d6585818b4d24cbd",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-21-02.html",
+      "embedded_date": "2002-06-21",
+      "bytes": 3996,
+      "sha256": "79c5524359223181064d2c47deed6f57d914397a89f851af2fc005e6519ae48b",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-25-04.html",
+      "embedded_date": "2004-06-25",
+      "bytes": 3733,
+      "sha256": "b8e5cf808ef7826896ac0cefb8425cd68100e8d688b4db79cf222c79aeca3e41",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-27-03.html",
+      "embedded_date": "2003-06-27",
+      "bytes": 4297,
+      "sha256": "b94a3cc04601750ddc1e8b633158f5f7f8fc9c453903b65a1701b2421a3b31f6",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-29-00.html",
+      "embedded_date": "2000-06-29",
+      "bytes": 4198,
+      "sha256": "4edbc11ffa51b927c2a1dd6d86fa168e3c1c81ccd533ece196c3b672da1c1139",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-29-01.html",
+      "embedded_date": "2000-06-29",
+      "bytes": 4090,
+      "sha256": "06dc469c2bd68aa06f2c0214a1f321fc80d8ecab656bbb1c42195e50f7fdf8b3",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-4-04.html",
+      "embedded_date": "2004-06-04",
+      "bytes": 3460,
+      "sha256": "b58df083c50c75fad4aa8929bbc4ec1c9a90dbd93885467311aa1ceeebf92430",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-6-03.html",
+      "embedded_date": "2003-06-06",
+      "bytes": 3224,
+      "sha256": "bb4eef5a49c168f164c11c7fa05915800fb01d8f2ba095584753bc0c74804853",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist6-7-02.html",
+      "embedded_date": "2002-06-07",
+      "bytes": 3253,
+      "sha256": "a48035c652adc8f776b7b11530d1324d18e051a6c132ad8fdbeb7d9043a0c2cd",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-11-03.html",
+      "embedded_date": "2003-07-11",
+      "bytes": 3852,
+      "sha256": "8a3aa9bceb692257956e8344bb5cba986d6c28c6c7366565662d643ddbec56c4",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-16-04.html",
+      "embedded_date": "2004-07-16",
+      "bytes": 3140,
+      "sha256": "628e7fc1ea63315e444e93cecb35b2a9f471d0cabcc12a4302742dca8ab7be76",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-18-03.html",
+      "embedded_date": "2003-07-18",
+      "bytes": 3967,
+      "sha256": "bb62b7c01d8f5a46ecfd81fdd7c2f01b6d7dce9345809d63568bb171b6de4ceb",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-19-02.html",
+      "embedded_date": "2002-07-19",
+      "bytes": 3474,
+      "sha256": "5976e5b1dd0dedb7f5fc8a1561b8c541c42c5401431ef3fa2029900f38258222",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-20-01.html",
+      "embedded_date": "2001-07-20",
+      "bytes": 3813,
+      "sha256": "2a230e615e6a7f52547312e2532ae7c7d149cdb910ef06ea99d6db8531e3e0f2",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-23-04.html",
+      "embedded_date": "2004-07-23",
+      "bytes": 3536,
+      "sha256": "f20f30fc8aa5a76f9148d728614e5d2b20c2fcee0013d4e66a3c76eae47b7cc4",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-25-03.html",
+      "embedded_date": "2003-07-25",
+      "bytes": 4362,
+      "sha256": "933765ec0dd53dfd12c259d62e086842d8c690afdb9c825fc5b9a9eda7a85079",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-27-01.html",
+      "embedded_date": "2001-07-27",
+      "bytes": 3786,
+      "sha256": "0c8c06cc530109625058226d54c0ab8e5d0ed12ef263cd20a7e4197002ffb9b6",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-30-04.html",
+      "embedded_date": "2004-07-30",
+      "bytes": 3947,
+      "sha256": "9dc3f676b4a19e996295694fd355eb8497f8686970fca6fbc9566fbd99306e57",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-4-03.html",
+      "embedded_date": "2003-07-04",
+      "bytes": 4004,
+      "sha256": "440119765723991824b7c8e83883a98c71bf6b8f09895b302b0621b8113aa36a",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-5-02.html",
+      "embedded_date": "2002-07-05",
+      "bytes": 3823,
+      "sha256": "3f28214a9095712aea9d3aa9aed35637bb7dde5e6e1d76ebe2bd6e42656982a5",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist7-9-04.html",
+      "embedded_date": "2004-07-09",
+      "bytes": 3523,
+      "sha256": "c99b1075c8b81d763b769bc18b68d5dacf8adac25fb61ae843ed7a769aab99fd",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-1-03.html",
+      "embedded_date": "2003-08-01",
+      "bytes": 3650,
+      "sha256": "4e43c4fd73bcb51e93047e3456a02378e88e20ad17b2baab37fdb84497e947c3",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-15-03.html",
+      "embedded_date": "2003-08-15",
+      "bytes": 4119,
+      "sha256": "7e3a4cd29738f7abe767c6ac2999eeb63c0d305d8e910fca92222021a86c1646",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-16-02.html",
+      "embedded_date": "2002-08-16",
+      "bytes": 3861,
+      "sha256": "b7526c5a23e9e2ea673dcef36e326bb81b36905fd268d210182798874e05e47f",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-17-01.html",
+      "embedded_date": "2001-08-17",
+      "bytes": 4159,
+      "sha256": "08aabc7a78fada6d473e860caba07099d3d99f77cc4ecfd1e600b6399a2c9908",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-2-02.html",
+      "embedded_date": "2002-08-02",
+      "bytes": 3868,
+      "sha256": "f654f06861f0558955e1959196d746346f7cc20308da0a2cedb6361fb2634971",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-22-03.html",
+      "embedded_date": "2003-08-22",
+      "bytes": 3388,
+      "sha256": "03b4ea12b7e0b490d671013969b9ea6f631f5fa34078fd8684668839c3d62d2d",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-29-03.html",
+      "embedded_date": "2003-08-29",
+      "bytes": 3519,
+      "sha256": "a7505a6bd790f97f9c135d464def84944e26b1904ae3ca12187dcdaa2b937bb8",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-3-01.html",
+      "embedded_date": "2001-08-03",
+      "bytes": 3667,
+      "sha256": "6cdf8e5d03c39a9e2d83d106a17241ea0852a7305508ea350c9270282a218611",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-30-02.html",
+      "embedded_date": "2002-08-30",
+      "bytes": 3297,
+      "sha256": "e50b6f8b6b16e80c6af93f765780c222f705c3170e6467dd2076db72c8803d3f",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-6-04.html",
+      "embedded_date": "2004-08-06",
+      "bytes": 3382,
+      "sha256": "70b88a29c51a1456ead410ac8c8bcaf379cfb5c0fc776b5a3f94f8a11f7e562e",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist8-8-03.html",
+      "embedded_date": "2003-08-08",
+      "bytes": 3674,
+      "sha256": "7e7a1bb0be0b84c8a207377da9f5d12d5e50fd8755cf0ca3db691f36b91a83e2",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist9-12-03.html",
+      "embedded_date": "2003-09-12",
+      "bytes": 4237,
+      "sha256": "103849f30eb76535ec91fc9d3b9a4e2097d1ba07f812a3feea1615630a2505ae",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist9-13-02.html",
+      "embedded_date": "2002-09-13",
+      "bytes": 3507,
+      "sha256": "6a92d9c4333ca530550c83f3e96b2d8e39f40d9bdca405c4e5b42b920164683f",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist9-19-03.html",
+      "embedded_date": "2003-09-19",
+      "bytes": 3480,
+      "sha256": "cfac5bf368e3597c4f76c1b75e816d2318bcc7d56457be36889c2cf85a189bfb",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist9-26-03a.html",
+      "embedded_date": "2003-09-26",
+      "bytes": 3649,
+      "sha256": "1c2fab14dc5065a2ef78fb8f30db899636522b7b0bafbe73b8faf05125155ed5",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist9-26-03b.html",
+      "embedded_date": "2003-09-26",
+      "bytes": 4045,
+      "sha256": "966b220611eef99268488e2c1ca3a3e5e10a05dd45fe0edf654ac5a1d00285d7",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "playlist9-5-03.html",
+      "embedded_date": "2003-09-05",
+      "bytes": 3861,
+      "sha256": "50f6d741b5f6bb576d9e1770061f5e27ca39c7b458c3a57ca81054ac841dbd93",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "rename/playlist_2005-01-07.html",
+      "embedded_date": "2005-01-07",
+      "bytes": 2940,
+      "sha256": "fba3d5737ca40a09da323a99b6b45277a812a00fcbe3f9cd93e727100bd9fc1b",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "rename/playlist_2005-01-14.html",
+      "embedded_date": "2005-01-14",
+      "bytes": 3815,
+      "sha256": "62e63ea5df35799967af13fb8c3001c13500970e075ce108b135b926cb1d53b5",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "rename/playlist_2005-01-21.html",
+      "embedded_date": "2005-01-21",
+      "bytes": 3140,
+      "sha256": "7c0a551a380bb516e3b035cfe076e878d280559fe2f8b0707339b0ba591586c7",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "rename/playlist_2005-01-28.html",
+      "embedded_date": "2005-01-28",
+      "bytes": 4031,
+      "sha256": "b5312753282bbfb4fd10c25b9a8112dac67cf39714bfb33e83146ced1e140c06",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "rename/playlist_2005-02-04.html",
+      "embedded_date": "2005-02-04",
+      "bytes": 3364,
+      "sha256": "3bdc471385312a4f0ca14fb416ca589f9e2d0b861ac8c43595425db88eeacfef",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "rename/playlist_2005-03-04.html",
+      "embedded_date": "2005-03-04",
+      "bytes": 3587,
+      "sha256": "b76a444ee5994fb1a3c9e9a978dbce74ed6f0b848ba1eb496734189672e7fbb9",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "rename/playlist_2005-04-08.html",
+      "embedded_date": "2005-04-08",
+      "bytes": 3640,
+      "sha256": "4a9cf70989c00ef59c0a7c6e6c27bd79b3c2830535eea1428a902d6320aee907",
+      "verification": "verified"
+    },
+    {
+      "collection": "recovered",
+      "path": "rename/playlist_2005-05-06.html",
+      "embedded_date": "2005-05-06",
+      "bytes": 3660,
+      "sha256": "20a9ab32c66e2416207cde18d4779c02f09aff3fd7bb10cb3218a496234b3f2c",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2000-10-13.html",
+      "embedded_date": "2000-10-13",
+      "bytes": 5015,
+      "sha256": "2f49dc7cb83d9838d12dd01baa79aa05ac37eb9c238dd60697785348bd53e52b",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2000-10-18.html",
+      "embedded_date": "2000-10-18",
+      "bytes": 3937,
+      "sha256": "dd6855e940c9bef28bb157bbc30abf4aca42abf13e1ff0dd817e6bd88f28a2a5",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2000-10-27.html",
+      "embedded_date": "2000-10-27",
+      "bytes": 4715,
+      "sha256": "be85552ba4464e868bbe826118be8913d2c942d652d0d8d561d82d158e4df257",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2000-11-10.html",
+      "embedded_date": "2001-11-10",
+      "bytes": 5060,
+      "sha256": "f856775c63671adce03b802dbe8d7f24dcfaeea0964f6afbdcc10a979c97d5ff",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2000-11-24.html",
+      "embedded_date": "2000-11-24",
+      "bytes": 4044,
+      "sha256": "65067e5fa3fcabf6e261a07ab825e16ca0a6f8bab213f37b7d6eb3552fe9a8cb",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2000-12-01.html",
+      "embedded_date": "2000-12-01",
+      "bytes": 4692,
+      "sha256": "07245728def99c5daec2a0bacaf9b5b7dddaa88b368ab361b2bd1963c5280a9d",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2000-12-15.html",
+      "embedded_date": "2000-12-15",
+      "bytes": 4817,
+      "sha256": "b16dfc78241961a86d66eddf02803d104891b1854954fabf9f0d834ad3823c6e",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-01-05.html",
+      "embedded_date": "2001-01-05",
+      "bytes": 4325,
+      "sha256": "1643dc59811debc8c51f2269261240b3dabd0f08a38a5b2a94ad92abba1eb413",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-01-19.html",
+      "embedded_date": "2001-01-19",
+      "bytes": 4785,
+      "sha256": "55110e9934f1252776b22405806ba67c9eca36baf09414cfcdc8c0f36d8b7a51",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-02-02.html",
+      "embedded_date": "2001-02-02",
+      "bytes": 4692,
+      "sha256": "eaf8e645f5bd674a24241614dc31871483a95a433f06fb4dc958e270b6bb95d5",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-02-09.html",
+      "embedded_date": "2001-02-09",
+      "bytes": 4184,
+      "sha256": "bc0d9c7472939b9266ba61d0b65c74c762626a186ba365552f4621195fd9db40",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-02-23.html",
+      "embedded_date": "2001-02-23",
+      "bytes": 3698,
+      "sha256": "922585457c489436f30b8c0834f6c0f97a11fc8a9c40c7cba3aa73711548ee8f",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-03-09.html",
+      "embedded_date": "2001-03-09",
+      "bytes": 5231,
+      "sha256": "37572edcf5e01e70ef120841186f0af105c973f295fcdf7fb83dcfe768272555",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-03-23.html",
+      "embedded_date": "2001-03-23",
+      "bytes": 4611,
+      "sha256": "b3d7b24247e168b788de20130d23d60a760e6e610275255ee5bf688dc6e6a96c",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-04-06.html",
+      "embedded_date": "2001-04-06",
+      "bytes": 4518,
+      "sha256": "23cc7ba99f505439109d741f5e84c76ff4b1a2b309ea41c97955615e4f32d067",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-04-20.html",
+      "embedded_date": "2001-04-20",
+      "bytes": 4135,
+      "sha256": "3f0e8dd0508caaf99719c96bdd9d2d8d0c9808352215ac4308b286782993a4a4",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-05-04.html",
+      "embedded_date": "2001-05-04",
+      "bytes": 4808,
+      "sha256": "87b438fdffbc0cbe6c421f1b3f290b0830a620c7950ed9f9d6038d73fb57e47a",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-05-18.html",
+      "embedded_date": "2001-05-18",
+      "bytes": 4391,
+      "sha256": "2f19ed12f04e0afe9345536db386b9fa7a0c03b75df8329035ca70b35623b335",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-06-01.html",
+      "embedded_date": "2001-06-01",
+      "bytes": 4830,
+      "sha256": "38eab9e2d93d9bfd7ebfa9265c666fbcf96051c0db777f8483169abee0b9eab4",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-06-15.html",
+      "embedded_date": "2001-06-15",
+      "bytes": 4878,
+      "sha256": "a3eeae67f45193c5b81c485266bfd0431659a123ddb9f5158503ebfad261a000",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-06-29.html",
+      "embedded_date": "2000-06-29",
+      "bytes": 4703,
+      "sha256": "94d5920cf392c35dea2e514ed18d0b4f2a5bde96d332a26f785553dd6bb357a4",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-07-20.html",
+      "embedded_date": "2001-07-20",
+      "bytes": 4410,
+      "sha256": "f43e97979ab302110c9e815da95296fedb634eafcb381e942a62956d49d6c6dc",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-07-27.html",
+      "embedded_date": "2001-07-27",
+      "bytes": 4407,
+      "sha256": "95d55b60dfdba0e9f901842f7c6b2d5d8738f6619d360bc34b1786ea5a8cd7ff",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-08-03.html",
+      "embedded_date": "2001-08-03",
+      "bytes": 4236,
+      "sha256": "67bbb9a858cf44db6e42c8f177e877e1d1a712a9cdd67cc0a593222994c1461f",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-08-17.html",
+      "embedded_date": "2001-08-17",
+      "bytes": 4777,
+      "sha256": "a4478408558a9c78ab3c00b3caa386a28a257a255ee279fdfbfe0dd073186327",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-10-19.html",
+      "embedded_date": "2001-10-19",
+      "bytes": 4607,
+      "sha256": "279a85ba93403d234ae83f5d12cd5b9ac50ebfe2dbe714b3b2889110f0c7f45e",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-11-02.html",
+      "embedded_date": "2001-11-02",
+      "bytes": 3938,
+      "sha256": "6fe33141454a6656b8b58f95c34ac68dbadcf91820b504c5cc626c37e4c3927f",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2001-12-21.html",
+      "embedded_date": "2001-12-21",
+      "bytes": 4058,
+      "sha256": "d6eb48356f0736aa19eadbcb704a5f4b826b94318ed96c23c89d7c8a7d7263a6",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-01-04.html",
+      "embedded_date": "2002-01-04",
+      "bytes": 4289,
+      "sha256": "e29a55f83617d9300e2057082c7b042833c42f85a97098937dbf803ae52d408e",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-01-18.html",
+      "embedded_date": "2002-01-18",
+      "bytes": 4817,
+      "sha256": "2d6d368c854cd5525b3111e7ca562201659abec32a791a5e8212ba8658f8ad16",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-02-01.html",
+      "embedded_date": "2002-02-01",
+      "bytes": 4612,
+      "sha256": "4930409c9046a125049ee7bd0c7c4f1b302301aa597bca49bc44c2005d150584",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-02-15.html",
+      "embedded_date": "2002-02-15",
+      "bytes": 654,
+      "sha256": "590e1441ef538e4ed4beb1ebca438e5c9f100c3b77bb3f382bdc262c737b7ef5",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-03-01.html",
+      "embedded_date": "2002-03-01",
+      "bytes": 4285,
+      "sha256": "18aa7e24444f33cc534222a038daa990638ee1e58f7e17a0c73ddc3a4e1309ee",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-03-15.html",
+      "embedded_date": "2002-03-15",
+      "bytes": 3733,
+      "sha256": "898bb529027cc3d2e8923fb6530b3b1b28f27624629ffd5ff48fdae7fbe68728",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-03-29.html",
+      "embedded_date": "2002-03-29",
+      "bytes": 5190,
+      "sha256": "cc4599096f7a6682aab1472b3f7d8846ff05b92ea63ebeae80c1d329e9ec36dd",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-04-26.html",
+      "embedded_date": "2002-04-26",
+      "bytes": 4580,
+      "sha256": "783bcaa80fe1bb890fcef10ea5bbcc73900a9616d0e7f5d9e9a8fd9a2391776e",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-05-10.html",
+      "embedded_date": "2002-05-10",
+      "bytes": 4121,
+      "sha256": "b33efe90b754f53b37246cfeaf57134b99cbef1b4f5a86ee549d69aaec049df8",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-05-24.html",
+      "embedded_date": "2002-05-24",
+      "bytes": 4318,
+      "sha256": "ff55d3b09f49ace88898843862953e63118688c4d084fc5b93b25028c2a23132",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-06-07.html",
+      "embedded_date": "2002-06-07",
+      "bytes": 3758,
+      "sha256": "f14169f7bcdb84476eb121e879587669922e68543df0b0a256eccb610b0d7ce8",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-06-21.html",
+      "embedded_date": "2002-06-21",
+      "bytes": 4561,
+      "sha256": "24ee4802bc546e651841744a455e4a1a8baff2c748c30e25f8e38f42f0aea35d",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-07-05.html",
+      "embedded_date": "2002-07-05",
+      "bytes": 4388,
+      "sha256": "39b3eb332d71ccd5e7b3b1f1c0386bbd6f0bcde42a9267605e02a6278aed3149",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-07-19.html",
+      "embedded_date": "2002-07-19",
+      "bytes": 4015,
+      "sha256": "68d108ffd244a4bbb262edb7affb6aca25b5f0b21f6485b60df5835c92dca093",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-08-02.html",
+      "embedded_date": "2002-08-02",
+      "bytes": 4427,
+      "sha256": "cc1335fc61da159208fb29b751db9f51aad883ba2b8339cd3219d3e2fc066c32",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-08-16.html",
+      "embedded_date": "2002-08-16",
+      "bytes": 4426,
+      "sha256": "35797bfe31cbc823d4e0ade0b30fc2b2cdc52bf509a74581c1430dd2e388be00",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-08-30.html",
+      "embedded_date": "2002-08-30",
+      "bytes": 3820,
+      "sha256": "8d104be9774fadbe6a8fec1d2b8ec0fb39ec3903543936ae0dc44977070abb28",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-09-13.html",
+      "embedded_date": "2002-09-13",
+      "bytes": 4036,
+      "sha256": "a01e6d6755e2eaca986f125ffd1d550ff66a1f65ba915a8486a8aeecb1f39cfd",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-10-11.html",
+      "embedded_date": "2002-10-11",
+      "bytes": 3743,
+      "sha256": "c27e555cb5f6e9815e163a0a3d9b202e166a541342f3d74e153919a6a1cee776",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-10-25.html",
+      "embedded_date": "2002-10-25",
+      "bytes": 3897,
+      "sha256": "2f8f1a6dae51d6bb141207d2c8ba44eb5bdb4be9d530447bceb92bc8a578f2cc",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-11-01.html",
+      "embedded_date": "2002-11-01",
+      "bytes": 3903,
+      "sha256": "b8922f8e6bcdf0dc1eb9b2dc67f917ed1943fee2898a0052f7edfe490ed2e90b",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-11-15.html",
+      "embedded_date": "2002-11-15",
+      "bytes": 3862,
+      "sha256": "a8be884cb67b2a55010914b7c50ee66ff830047ffe3443109d985aaeafaa5d63",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-11-19.html",
+      "embedded_date": "2002-11-19",
+      "bytes": 4130,
+      "sha256": "ee4880699cec70eda272f11dc31eb900f2c2a61183718ae05d9f5dbc50df22a1",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-11-22.html",
+      "embedded_date": "2002-11-22",
+      "bytes": 4228,
+      "sha256": "c88c7c7a15f44493dd4679e5afbd5097eab03d714aa74182cf0e10269244a476",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-12-06.html",
+      "embedded_date": "2002-12-06",
+      "bytes": 4520,
+      "sha256": "f847cbfe92a2267918190e51471584f88a6a7c4f2740269857eab1bd3ffeaa5c",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2002-12-20.html",
+      "embedded_date": "2002-12-20",
+      "bytes": 4217,
+      "sha256": "85d9d6fcb937b12050b2d8d5383a4df4c94d2dc327d70a4bf1d8380aee4a3ffe",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-01-03.html",
+      "embedded_date": "2003-01-03",
+      "bytes": 3702,
+      "sha256": "8364c1f73234f9fd40a0cec6e0a7ed9926c7b1b1d25ee0a5b0f121c2995e6f51",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-01-17.html",
+      "embedded_date": "2003-01-17",
+      "bytes": 3995,
+      "sha256": "bc5e0da43e435b9ee27c1028951158b56a72050fd98cb99bcc9816602033c14a",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-01-31.html",
+      "embedded_date": "2003-01-31",
+      "bytes": 4286,
+      "sha256": "9211a87d9ea7be787a4e86c19dbdb690b5fdb740416db26490a6753d00b7dec2",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-02-14.html",
+      "embedded_date": "2003-02-14",
+      "bytes": 577,
+      "sha256": "90a4179ba8a6aa7475902ef8e3583bcecb47d7fefdd12bcc47499c9dc88cffe4",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-02-28.html",
+      "embedded_date": "2003-02-28",
+      "bytes": 4414,
+      "sha256": "0ca82b4cc05e21a66c2770f455070c4a5122e77b8ff78e41f517c309197aeaab",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-03-14.html",
+      "embedded_date": "2003-03-14",
+      "bytes": 3929,
+      "sha256": "722ca1d73eb86ef23555c7679d7adba1af0e8956627efc7f925fd0631896fccf",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-03-28.html",
+      "embedded_date": "2003-03-28",
+      "bytes": 3833,
+      "sha256": "e9d78199b922138a651a13ba2723d954d3ae7fe1b1320292cd5c88b8ce35ac17",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-04-11.html",
+      "embedded_date": "2003-04-11",
+      "bytes": 4317,
+      "sha256": "8a1814c1df566acfe2387c7c8b8cd87fc8abada9812b5004d03d36752d234f3b",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-04-25.html",
+      "embedded_date": "2003-04-25",
+      "bytes": 3950,
+      "sha256": "fc5488cba812a37693e9bb5c455f08f1b4b6c0a00e3087d9c714b6d261094297",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-05-09.html",
+      "embedded_date": "2003-05-09",
+      "bytes": 3990,
+      "sha256": "a2617b14d4b40012109708e5e00a49ef1e54623e8a2b038ce02c72c06d8eb879",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-05-23.html",
+      "embedded_date": "2003-05-23",
+      "bytes": 4190,
+      "sha256": "5dbbd97d44b345a254bdd588d66b785ae86b51374c2996e7b6c22b1d22d47abe",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-05-30.html",
+      "embedded_date": "2003-05-30",
+      "bytes": 4106,
+      "sha256": "428e09efcbdd7b809976f3c899522bbbaabc30335ba01c045da125e5972495cc",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-06-06.html",
+      "embedded_date": "2003-06-06",
+      "bytes": 3759,
+      "sha256": "3476c314853746a0518d82eec8da5f8b308246de6b8e5ac592f15dbcf45c51ca",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-06-13.html",
+      "embedded_date": "2003-06-13",
+      "bytes": 4423,
+      "sha256": "da22042e9b5d9609fc9c13eff0ee069fc1c492fcdb0d6a13ad4dd1ac7ed6ae47",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-06-20.html",
+      "embedded_date": "2003-06-20",
+      "bytes": 4348,
+      "sha256": "2cf8d96f439d853ddd172333860b8956238f3a7b2612180a5f9a6b39512e21b5",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-06-27.html",
+      "embedded_date": "2003-06-27",
+      "bytes": 4886,
+      "sha256": "7f36dad1fab8ed34437ad2d7cd22058525fe172f1c67bb70d6257b3967a87cb2",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-07-04.html",
+      "embedded_date": "2003-07-04",
+      "bytes": 4581,
+      "sha256": "eb79299004a967ca67067ccbaeb75894059c655f09c0d5dd06d0d7abb68cef1d",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-07-11.html",
+      "embedded_date": "2003-07-11",
+      "bytes": 4417,
+      "sha256": "2b06f04d0cfaa3b1e589403bc04bffc1c97fc46e7867bdbf37f55cb2640f9657",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-07-18.html",
+      "embedded_date": "2003-07-18",
+      "bytes": 4532,
+      "sha256": "063885f184eb711664180ae3425f5d0ebc42ef7676ff46b474e2833a4cafffe2",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-07-25.html",
+      "embedded_date": "2003-07-25",
+      "bytes": 4969,
+      "sha256": "0a2b345b5ac860332acc733119b53e52be8de1c5dc3aaec0d6bcbc138b24bc94",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-08-01.html",
+      "embedded_date": "2003-08-01",
+      "bytes": 4203,
+      "sha256": "fc277b0f80277dbd79e685f3b8e143ed974fb84b018acfdac10a48db73ffe2a5",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-08-08.html",
+      "embedded_date": "2003-08-08",
+      "bytes": 4221,
+      "sha256": "d9df4c2381ef97ca8ca8bccab5b8a4ee4072a218a32508cd1932cea96e540b92",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-08-15.html",
+      "embedded_date": "2003-08-15",
+      "bytes": 4702,
+      "sha256": "592684cc607e52017c41de04eb63320f34fe6b2e0508df8226792d6873195b06",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-08-22.html",
+      "embedded_date": "2003-08-22",
+      "bytes": 3917,
+      "sha256": "27a31803b52b5320d7cbc0682af83e95fff4d91357c54976fd6ab142c9849d86",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-08-29.html",
+      "embedded_date": "2003-08-29",
+      "bytes": 4066,
+      "sha256": "c04847869cc582e93192f6212f944de1a91a541b28b64e664a1aa5437a8ab85a",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-09-05.html",
+      "embedded_date": "2003-09-05",
+      "bytes": 4426,
+      "sha256": "b4c16042ed52079f9648e518c4620a100091764a4fe7e86fda0464b7e8c63084",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-09-12.html",
+      "embedded_date": "2003-09-12",
+      "bytes": 4820,
+      "sha256": "ffb4bafc0d08f282f134e96ba3adbf08555c8ad2317f42b529a4e2f1b4a988a8",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-09-19.html",
+      "embedded_date": "2003-09-19",
+      "bytes": 4015,
+      "sha256": "b6d16206d005cb29127afc76a43988162e3ff6d3af4449e2d141adfa1d56054a",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-09-26a.html",
+      "embedded_date": "2003-09-26",
+      "bytes": 4202,
+      "sha256": "dadd4dae063782ff846ed46f88426974ac9ae2595f4ac8ab8669f9a11882a0f6",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-09-26b.html",
+      "embedded_date": "2003-09-26",
+      "bytes": 4622,
+      "sha256": "cb58ca4e18ee9101485bf269ae25d2fb6a132ff8b90109cbb4d4b84b9fd48b76",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-10-03.html",
+      "embedded_date": "2003-10-03",
+      "bytes": 3827,
+      "sha256": "b6f81d619a6ee026a5a7a0cb0ef5d5fd02eefc1af82da04eea0ec9b83eb406fa",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-10-10.html",
+      "embedded_date": "2003-10-10",
+      "bytes": 4265,
+      "sha256": "0053825a39b51e6e3c27d2ffefc83d1def197a405f0ec82f21fec3643dc776e2",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-10-17.html",
+      "embedded_date": "2003-10-17",
+      "bytes": 4400,
+      "sha256": "440788cbb8c59fb807c251b5a78a51a8de70b01ad51fd5c073443091bc1f1e40",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-10-24.html",
+      "embedded_date": "2003-10-24",
+      "bytes": 4032,
+      "sha256": "4cbfca5ad112515e4e03f1e8301e8972775004d6be06f5c1a1394d76ab1d533b",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-11-07.html",
+      "embedded_date": "2003-11-07",
+      "bytes": 4362,
+      "sha256": "7b564338d798f4c702ecec388794490141430fd40dade70357b04553028db0d6",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-11-14.html",
+      "embedded_date": "2003-11-14",
+      "bytes": 4794,
+      "sha256": "b897d5238861dc84ee5666f79e25a4939c42957149df50492697fba79ad0c5d1",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-11-21.html",
+      "embedded_date": "2003-11-21",
+      "bytes": 4538,
+      "sha256": "9ae576a3424664b3787b4999a655145048bc2b02ee108ca09c058f3439e19fe9",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-11-28.html",
+      "embedded_date": "2003-11-28",
+      "bytes": 4437,
+      "sha256": "42fd6180f2e2633c7e669f832f1761c9a5c65888192da9b9a49b8ce7d0dd4251",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-12-05.html",
+      "embedded_date": "2003-12-05",
+      "bytes": 4965,
+      "sha256": "b5e90b6e018112b5c22f175f98f2ed70ba6516e7bfc2f16df6bf2bc67a439ecb",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-12-12.html",
+      "embedded_date": "2003-12-12",
+      "bytes": 4505,
+      "sha256": "fa25f491fa08a2aeb014d6904ce05e8eeb2c831c4ad8a6a4b3a98f8b5ecf6075",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2003-12-19.html",
+      "embedded_date": "2003-12-19",
+      "bytes": 4532,
+      "sha256": "5ed858aa9663ee13c73932939d69124cfc8159d4b74659f93389fde010607381",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-01-02.html",
+      "embedded_date": "2004-01-02",
+      "bytes": 4292,
+      "sha256": "82078bf4e82e44516fc9a9ad2184b47a77fd4b035f742bbc5dee1ff24a434f9e",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-01-09.html",
+      "embedded_date": "2004-01-09",
+      "bytes": 4577,
+      "sha256": "865afac851b4b0fe91bd9e98bd99894a172d021788bd5a160b34bfb498ec7c47",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-01-16.html",
+      "embedded_date": "2004-01-16",
+      "bytes": 4198,
+      "sha256": "e29ec278803c429467f4beec9b3cb1792d09e2b91d6dba4ad76fc568baca615e",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-01-23.html",
+      "embedded_date": "2004-01-23",
+      "bytes": 4598,
+      "sha256": "07cbce035846ce2637e367619f430a54334a32fd5731f1d03c6c203595593dda",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-01-30.html",
+      "embedded_date": "2004-01-30",
+      "bytes": 4300,
+      "sha256": "fd460e22a567f542c0c8056a9c6ce70a6e68fc4c7b4920aabc56862875a5212e",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-02-06.html",
+      "embedded_date": "2004-02-07",
+      "bytes": 4715,
+      "sha256": "90169affcc2f7023f92175af2f95577ee433d952585092af7f86263969d78ee0",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-02-13.html",
+      "embedded_date": "2004-02-13",
+      "bytes": 5005,
+      "sha256": "cbe628264ebed3bd0e0c4e7ada428729c651d79f860c11e9ddc9113dfdee6dd5",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-02-20.html",
+      "embedded_date": "2004-02-20",
+      "bytes": 4458,
+      "sha256": "4fe3dd1db410dbb2c35bacf01d9b01bc0d67c755e5c132330c75be50294e7334",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-02-27.html",
+      "embedded_date": "2004-02-27",
+      "bytes": 4214,
+      "sha256": "7b69c6efb353ea09ea89e62a786e5b974cb8c3ab997c8bd343d5986802d3bc4e",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-03-05.html",
+      "embedded_date": "2004-03-05",
+      "bytes": 4460,
+      "sha256": "31c70bce04bce51653c5861d8c0f70f1e22008328496b571827ea628c03387de",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-03-12.html",
+      "embedded_date": "2004-03-12",
+      "bytes": 4120,
+      "sha256": "49d505d86721588c7a22547bca3b47234f6f00ea5c2327c5e440ebf7f4ec8938",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-03-19.html",
+      "embedded_date": "2004-03-19",
+      "bytes": 4312,
+      "sha256": "e44b5f49e147846bc1e613549116beff064aa4a8a9ecbf1e53f9af4b115a2c70",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-03-26.html",
+      "embedded_date": "2004-03-26",
+      "bytes": 4286,
+      "sha256": "748fef0ef6d0bc6fc48402d499b7fc1d6cdbe389c5bcf239956edb6052a86085",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-04-02.html",
+      "embedded_date": "2004-04-02",
+      "bytes": 4226,
+      "sha256": "fb12e092fdd7b3a93b37100c14eeb61633b3a282e8dfad2ef96a6325f81012fc",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-04-09.html",
+      "embedded_date": "2004-04-09",
+      "bytes": 4315,
+      "sha256": "fe3594dd6ddb2a47cec6397682d8c1f6558cc878429506922a87f2d22ce7bc5d",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-04-16.html",
+      "embedded_date": "2004-04-16",
+      "bytes": 4337,
+      "sha256": "a9bec7f5b139d37790cb0afb3c3facb05d7b88cce0b7147ad92f432634fe25e3",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-04-23.html",
+      "embedded_date": "2004-04-23",
+      "bytes": 4159,
+      "sha256": "069673af527ce646a2c058656d08ea835f00471fd723c5978b5e77d1d99dc773",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-04-30.html",
+      "embedded_date": "2004-04-30",
+      "bytes": 3740,
+      "sha256": "e0f3f376e24eaf1fbb8d430f5b193ddc8719da1f766bea389444cb703149e2e7",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-05-07.html",
+      "embedded_date": "2004-05-07",
+      "bytes": 4271,
+      "sha256": "9aad1f9c26aafb984e916d72af0e0f5c55c8245c9867363d3823354749ed72e3",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-05-14.html",
+      "embedded_date": "2004-05-14",
+      "bytes": 4352,
+      "sha256": "6f61995e5085f7a3f226c0b2f17021730fb769eec01a31d5899266554a81e48c",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-05-21.html",
+      "embedded_date": "2004-05-21",
+      "bytes": 3981,
+      "sha256": "856905fb07c2e1ed6d0a07c98964ddcda297ae3d8ae46e05c946bb5245812a51",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-05-28.html",
+      "embedded_date": "2004-05-28",
+      "bytes": 3959,
+      "sha256": "d09a3d0ae9019b166a5563418826b461d919bed4322bc3da73ae6027b45cfda0",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-06-04.html",
+      "embedded_date": "2004-06-04",
+      "bytes": 3989,
+      "sha256": "88f0b7c7d11ee6ced9218cc5fcb834f7e861291881ce044fc324033f175e2267",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-06-11.html",
+      "embedded_date": "2004-06-11",
+      "bytes": 4315,
+      "sha256": "a19c109479277f9eb921c534fe7a59610c3c534a652d42c8ccc1dbdae7950ab1",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-06-18.html",
+      "embedded_date": "2004-06-18",
+      "bytes": 3776,
+      "sha256": "a60905dea06cae34cd7738dbeb6692540f903976a7054e0f5d05b58c074493d7",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-06-25.html",
+      "embedded_date": "2004-06-25",
+      "bytes": 4034,
+      "sha256": "dc289b6e4710300d3a6e93794b2b23abe6feba73da045d4f8dff326629ff69ee",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-07-09.html",
+      "embedded_date": "2004-07-09",
+      "bytes": 3824,
+      "sha256": "6b6c14c733383c71b7755240ac977bbd9977680d54ef33d53723d35c77658c1c",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-07-16.html",
+      "embedded_date": "2004-07-16",
+      "bytes": 3441,
+      "sha256": "21ef8af9d61fd3ebb9f44796d408dcf726feaa6d2a5e2dd9f6b05b4c999357f1",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-07-23.html",
+      "embedded_date": "2004-07-23",
+      "bytes": 3837,
+      "sha256": "159e0d3e702c28ddc58ab2a2436321c8565d9eebc5a60306d9494fde44fea6eb",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-07-30.html",
+      "embedded_date": "2004-07-30",
+      "bytes": 4248,
+      "sha256": "083e08b3c516ea864182d91e496f8876ef694944a10352eace9a0c36750d9b09",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-08-06.html",
+      "embedded_date": "2004-08-06",
+      "bytes": 3683,
+      "sha256": "3e614361133320084adb7b71d70079249a7579e3a7cb53fcf6d012b1e01d0c42",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2004-12-17.html",
+      "embedded_date": "2004-12-17",
+      "bytes": 3955,
+      "sha256": "105777fb84ca9e70855f0613d27834151ea821a7af6b097fedc7a2fcc5194de5",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2005-01-07.html",
+      "embedded_date": "2005-01-07",
+      "bytes": 2920,
+      "sha256": "d8d325d58327c5586f0cf7c5adaeb284aca19894826ee71556983ce55c24550d",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2005-01-14.html",
+      "embedded_date": "2005-01-14",
+      "bytes": 3795,
+      "sha256": "8e45ad22c88f622fe429ad88ce2d139435fd81c8b705210d796d807445de3037",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2005-01-21.html",
+      "embedded_date": "2005-01-21",
+      "bytes": 3120,
+      "sha256": "7f0923d429df2aa01b0e9211d7f40128000912f4580a2c4f2627481af3c76ea0",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2005-01-28.html",
+      "embedded_date": "2005-01-28",
+      "bytes": 4011,
+      "sha256": "1a1ac4b7b1ca8519ea9059af19d9204ec8876b2ae1e6c02f1253669ac005e117",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2005-02-04.html",
+      "embedded_date": "2005-02-04",
+      "bytes": 3364,
+      "sha256": "3bdc471385312a4f0ca14fb416ca589f9e2d0b861ac8c43595425db88eeacfef",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2005-03-04.html",
+      "embedded_date": "2005-03-04",
+      "bytes": 3587,
+      "sha256": "b76a444ee5994fb1a3c9e9a978dbce74ed6f0b848ba1eb496734189672e7fbb9",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2005-04-08.html",
+      "embedded_date": "2005-04-08",
+      "bytes": 3640,
+      "sha256": "4a9cf70989c00ef59c0a7c6e6c27bd79b3c2830535eea1428a902d6320aee907",
+      "verification": "verified"
+    },
+    {
+      "collection": "git",
+      "path": "playlist_2005-05-06.html",
+      "embedded_date": "2005-05-06",
+      "bytes": 3660,
+      "sha256": "20a9ab32c66e2416207cde18d4779c02f09aff3fd7bb10cb3218a496234b3f2c",
+      "verification": "verified"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "description": "Explicit relationships among source records. Relationships preserve source identity and do not merge records.",
+  "relationships": [
+    {
+      "id": "broadcast-2003-09-26-a",
+      "type": "same_broadcast",
+      "date": "2003-09-26",
+      "sources": [
+        "raw:rawdone/92603",
+        "recovered:playlist9-26-03a.html",
+        "git:playlist_2003-09-26a.html"
+      ],
+      "note": "First of two distinct broadcasts represented on this date. All three sources match at 39 tracks."
+    },
+    {
+      "id": "broadcast-2003-09-26-b",
+      "type": "same_broadcast",
+      "date": "2003-09-26",
+      "sources": [
+        "raw:rawdone/92603b",
+        "recovered:playlist9-26-03b.html",
+        "git:playlist_2003-09-26b.html"
+      ],
+      "note": "Second of two distinct broadcasts represented on this date. All three sources match at 43 tracks."
+    },
+    {
+      "id": "broadcast-2004-03-19",
+      "type": "same_broadcast",
+      "date": "2004-03-19",
+      "sources": [
+        "raw:rawdone/31904",
+        "recovered:playlist3-19-04.html",
+        "git:playlist_2004-03-19.html"
+      ],
+      "note": "The 38-track raw, recovered, and Git sources match."
+    },
+    {
+      "id": "variant-2004-03-19-short-raw",
+      "type": "unresolved_variant",
+      "date": "2004-03-19",
+      "sources": [
+        "raw:rawdone/31904]",
+        "raw:rawdone/31904"
+      ],
+      "note": "The 13-track source shares the first six tracks with the 38-track raw source, but differs at track 7 and ends at track 13. Its origin and relationship are unknown."
+    },
+    {
+      "id": "broadcast-2001-06-29",
+      "type": "same_broadcast",
+      "date": null,
+      "sources": [
+        "recovered:playlist6-29-01.html",
+        "git:playlist_2001-06-29.html"
+      ],
+      "note": "The recovered and Git sources contain the same 41-track sequence. Their extracted date and page title say 2000-06-29; the filename and broadcast log support 2001-06-29. The proposed date is not confirmed.",
+      "proposed_date": "2001-06-29"
+    },
+    {
+      "id": "variant-2001-06-29-extra-tracks",
+      "type": "unresolved_variant",
+      "date": null,
+      "sources": [
+        "recovered:playlist6-29-00.html",
+        "recovered:playlist6-29-01.html"
+      ],
+      "note": "The 43-track page shares the 41-track sequence with the other page, then adds Technoheads / bis / Girl Star and an empty row. The origin of this difference is unknown. Both pages retain their extracted date of 2000-06-29; 2001-06-29 is a proposed date, not a confirmed one.",
+      "proposed_date": "2001-06-29"
+    },
+    {
+      "id": "broadcast-2005-01-07",
+      "type": "same_broadcast",
+      "date": "2005-01-07",
+      "sources": [
+        "raw:10705",
+        "recovered:playlist1-7-05.html",
+        "recovered:rename/playlist_2005-01-07.html",
+        "git:playlist_2005-01-07.html"
+      ],
+      "note": "All four sources have identical 27-track sequences. File hashes differ; the recovered rename copy is retained as a distinct archival artifact."
+    },
+    {
+      "id": "broadcast-2005-01-14",
+      "type": "same_broadcast",
+      "date": "2005-01-14",
+      "sources": [
+        "raw:11405",
+        "recovered:playlist1-14-05.html",
+        "recovered:rename/playlist_2005-01-14.html",
+        "git:playlist_2005-01-14.html"
+      ],
+      "note": "All four sources have identical 36-track sequences. File hashes differ; the recovered rename copy is retained as a distinct archival artifact."
+    },
+    {
+      "id": "broadcast-2005-01-21",
+      "type": "same_broadcast",
+      "date": "2005-01-21",
+      "sources": [
+        "raw:12105",
+        "recovered:playlist1-21-05.html",
+        "recovered:rename/playlist_2005-01-21.html",
+        "git:playlist_2005-01-21.html"
+      ],
+      "note": "All four sources have identical 28-track sequences. File hashes differ; the recovered rename copy is retained as a distinct archival artifact."
+    },
+    {
+      "id": "broadcast-2005-01-28",
+      "type": "same_broadcast",
+      "date": "2005-01-28",
+      "sources": [
+        "raw:12805",
+        "recovered:playlist1-28-05.html",
+        "recovered:rename/playlist_2005-01-28.html",
+        "git:playlist_2005-01-28.html"
+      ],
+      "note": "All four sources have identical 39-track sequences. File hashes differ; the recovered rename copy is retained as a distinct archival artifact."
+    }
+  ]
+}

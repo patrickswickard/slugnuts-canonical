@@ -1,0 +1,1390 @@
+{
+  "schema_version": 1,
+  "description": "Explicit relationships among source records. Relationships preserve source identity and do not merge records.",
+  "relationships": [
+    {
+      "id": "broadcast-2003-09-26-a",
+      "type": "same_broadcast",
+      "date": "2003-09-26",
+      "sources": [
+        "raw:rawdone/92603",
+        "recovered:playlist9-26-03a.html",
+        "git:playlist_2003-09-26a.html"
+      ],
+      "note": "First of two distinct broadcasts represented on this date. All three sources match at 39 tracks."
+    },
+    {
+      "id": "broadcast-2003-09-26-b",
+      "type": "same_broadcast",
+      "date": "2003-09-26",
+      "sources": [
+        "raw:rawdone/92603b",
+        "recovered:playlist9-26-03b.html",
+        "git:playlist_2003-09-26b.html"
+      ],
+      "note": "Second of two distinct broadcasts represented on this date. All three sources match at 43 tracks."
+    },
+    {
+      "id": "broadcast-2004-03-19",
+      "type": "same_broadcast",
+      "date": "2004-03-19",
+      "sources": [
+        "raw:rawdone/31904",
+        "recovered:playlist3-19-04.html",
+        "git:playlist_2004-03-19.html"
+      ],
+      "note": "The 38-track raw, recovered, and Git sources match."
+    },
+    {
+      "id": "variant-2004-03-19-short-raw",
+      "type": "unresolved_variant",
+      "date": "2004-03-19",
+      "sources": [
+        "raw:rawdone/31904]",
+        "raw:rawdone/31904"
+      ],
+      "note": "The 13-track source shares the first six tracks with the 38-track raw source, but differs at track 7 and ends at track 13. Its origin and relationship are unknown."
+    },
+    {
+      "id": "broadcast-2001-06-29",
+      "type": "same_broadcast",
+      "date": null,
+      "sources": [
+        "recovered:playlist6-29-01.html",
+        "git:playlist_2001-06-29.html"
+      ],
+      "note": "The recovered and Git sources contain the same 41-track sequence. Their extracted date and page title say 2000-06-29; the filename and broadcast log support 2001-06-29. The proposed date is not confirmed.",
+      "proposed_date": "2001-06-29"
+    },
+    {
+      "id": "variant-2001-06-29-extra-tracks",
+      "type": "unresolved_variant",
+      "date": null,
+      "sources": [
+        "recovered:playlist6-29-00.html",
+        "recovered:playlist6-29-01.html"
+      ],
+      "note": "The 43-track page shares the 41-track sequence with the other page, then adds Technoheads / bis / Girl Star and an empty row. The origin of this difference is unknown. Both pages retain their extracted date of 2000-06-29; 2001-06-29 is a proposed date, not a confirmed one.",
+      "proposed_date": "2001-06-29"
+    },
+    {
+      "id": "broadcast-2005-01-07",
+      "type": "same_broadcast",
+      "date": "2005-01-07",
+      "sources": [
+        "raw:10705",
+        "recovered:playlist1-7-05.html",
+        "recovered:rename/playlist_2005-01-07.html",
+        "git:playlist_2005-01-07.html"
+      ],
+      "note": "All four sources have identical 27-track sequences. File hashes differ; the recovered rename copy is retained as a distinct archival artifact."
+    },
+    {
+      "id": "broadcast-2005-01-14",
+      "type": "same_broadcast",
+      "date": "2005-01-14",
+      "sources": [
+        "raw:11405",
+        "recovered:playlist1-14-05.html",
+        "recovered:rename/playlist_2005-01-14.html",
+        "git:playlist_2005-01-14.html"
+      ],
+      "note": "All four sources have identical 36-track sequences. File hashes differ; the recovered rename copy is retained as a distinct archival artifact."
+    },
+    {
+      "id": "broadcast-2005-01-21",
+      "type": "same_broadcast",
+      "date": "2005-01-21",
+      "sources": [
+        "raw:12105",
+        "recovered:playlist1-21-05.html",
+        "recovered:rename/playlist_2005-01-21.html",
+        "git:playlist_2005-01-21.html"
+      ],
+      "note": "All four sources have identical 28-track sequences. File hashes differ; the recovered rename copy is retained as a distinct archival artifact."
+    },
+    {
+      "id": "broadcast-2005-01-28",
+      "type": "same_broadcast",
+      "date": "2005-01-28",
+      "sources": [
+        "raw:12805",
+        "recovered:playlist1-28-05.html",
+        "recovered:rename/playlist_2005-01-28.html",
+        "git:playlist_2005-01-28.html"
+      ],
+      "note": "All four sources have identical 39-track sequences. File hashes differ; the recovered rename copy is retained as a distinct archival artifact."
+    },
+    {
+      "id": "broadcast-2000-10-18",
+      "type": "same_broadcast",
+      "date": "2000-10-18",
+      "sources": [
+        "git:playlist_2000-10-18.html",
+        "recovered:playlist10-18-00.html"
+      ],
+      "note": "All 2 sources match at 34 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2000-10-27",
+      "type": "same_broadcast",
+      "date": "2000-10-27",
+      "sources": [
+        "git:playlist_2000-10-27.html",
+        "recovered:playlist10-27-00.html"
+      ],
+      "note": "All 2 sources match at 44 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2000-11-24",
+      "type": "same_broadcast",
+      "date": "2000-11-24",
+      "sources": [
+        "git:playlist_2000-11-24.html",
+        "recovered:playlist11-24-00.html"
+      ],
+      "note": "All 2 sources match at 36 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2000-12-01",
+      "type": "same_broadcast",
+      "date": "2000-12-01",
+      "sources": [
+        "git:playlist_2000-12-01.html",
+        "recovered:playlist12-1-00.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2000-12-15",
+      "type": "same_broadcast",
+      "date": "2000-12-15",
+      "sources": [
+        "git:playlist_2000-12-15.html",
+        "recovered:playlist12-15-00.html"
+      ],
+      "note": "All 2 sources match at 44 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-01-05",
+      "type": "same_broadcast",
+      "date": "2001-01-05",
+      "sources": [
+        "git:playlist_2001-01-05.html",
+        "recovered:playlist1-5-01.html"
+      ],
+      "note": "All 2 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-01-19",
+      "type": "same_broadcast",
+      "date": "2001-01-19",
+      "sources": [
+        "git:playlist_2001-01-19.html",
+        "recovered:playlist1-19-01.html"
+      ],
+      "note": "All 2 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-02-02",
+      "type": "same_broadcast",
+      "date": "2001-02-02",
+      "sources": [
+        "git:playlist_2001-02-02.html",
+        "recovered:playlist2-2-01.html"
+      ],
+      "note": "All 2 sources match at 45 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-02-09",
+      "type": "same_broadcast",
+      "date": "2001-02-09",
+      "sources": [
+        "git:playlist_2001-02-09.html",
+        "recovered:playlist2-9-01.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-02-23",
+      "type": "same_broadcast",
+      "date": "2001-02-23",
+      "sources": [
+        "git:playlist_2001-02-23.html",
+        "recovered:playlist2-23-01.html"
+      ],
+      "note": "All 2 sources match at 31 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-03-09",
+      "type": "same_broadcast",
+      "date": "2001-03-09",
+      "sources": [
+        "git:playlist_2001-03-09.html",
+        "recovered:playlist3-9-01.html"
+      ],
+      "note": "All 2 sources match at 48 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-03-23",
+      "type": "same_broadcast",
+      "date": "2001-03-23",
+      "sources": [
+        "git:playlist_2001-03-23.html",
+        "recovered:playlist3-23-01.html"
+      ],
+      "note": "All 2 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-04-06",
+      "type": "same_broadcast",
+      "date": "2001-04-06",
+      "sources": [
+        "git:playlist_2001-04-06.html",
+        "recovered:playlist4-6-01.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-04-20",
+      "type": "same_broadcast",
+      "date": "2001-04-20",
+      "sources": [
+        "git:playlist_2001-04-20.html",
+        "recovered:playlist4-20-01.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-05-04",
+      "type": "same_broadcast",
+      "date": "2001-05-04",
+      "sources": [
+        "git:playlist_2001-05-04.html",
+        "recovered:playlist5-4-01.html"
+      ],
+      "note": "All 2 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-05-18",
+      "type": "same_broadcast",
+      "date": "2001-05-18",
+      "sources": [
+        "git:playlist_2001-05-18.html",
+        "recovered:playlist5-18-01.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-06-01",
+      "type": "same_broadcast",
+      "date": "2001-06-01",
+      "sources": [
+        "git:playlist_2001-06-01.html",
+        "recovered:playlist6-1-01.html"
+      ],
+      "note": "All 2 sources match at 44 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-06-15",
+      "type": "same_broadcast",
+      "date": "2001-06-15",
+      "sources": [
+        "git:playlist_2001-06-15.html",
+        "recovered:playlist6-15-01.html"
+      ],
+      "note": "All 2 sources match at 42 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-07-20",
+      "type": "same_broadcast",
+      "date": "2001-07-20",
+      "sources": [
+        "git:playlist_2001-07-20.html",
+        "recovered:playlist7-20-01.html"
+      ],
+      "note": "All 2 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-07-27",
+      "type": "same_broadcast",
+      "date": "2001-07-27",
+      "sources": [
+        "git:playlist_2001-07-27.html",
+        "recovered:playlist7-27-01.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-08-03",
+      "type": "same_broadcast",
+      "date": "2001-08-03",
+      "sources": [
+        "git:playlist_2001-08-03.html",
+        "recovered:playlist8-3-01.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-08-17",
+      "type": "same_broadcast",
+      "date": "2001-08-17",
+      "sources": [
+        "git:playlist_2001-08-17.html",
+        "recovered:playlist8-17-01.html"
+      ],
+      "note": "All 2 sources match at 42 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-10-19",
+      "type": "same_broadcast",
+      "date": "2001-10-19",
+      "sources": [
+        "git:playlist_2001-10-19.html",
+        "recovered:playlist10-19-01.html"
+      ],
+      "note": "All 2 sources match at 44 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-11-02",
+      "type": "same_broadcast",
+      "date": "2001-11-02",
+      "sources": [
+        "git:playlist_2001-11-02.html",
+        "recovered:playlist11-02-01.html"
+      ],
+      "note": "All 2 sources match at 34 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-12-21",
+      "type": "same_broadcast",
+      "date": "2001-12-21",
+      "sources": [
+        "git:playlist_2001-12-21.html",
+        "recovered:playlist12-21-01.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-01-04",
+      "type": "same_broadcast",
+      "date": "2002-01-04",
+      "sources": [
+        "git:playlist_2002-01-04.html",
+        "recovered:playlist1-4-02.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-01-18",
+      "type": "same_broadcast",
+      "date": "2002-01-18",
+      "sources": [
+        "git:playlist_2002-01-18.html",
+        "recovered:playlist1-18-02.html"
+      ],
+      "note": "All 2 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-02-01",
+      "type": "same_broadcast",
+      "date": "2002-02-01",
+      "sources": [
+        "git:playlist_2002-02-01.html",
+        "recovered:playlist2-1-02.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-02-15",
+      "type": "same_broadcast",
+      "date": "2002-02-15",
+      "sources": [
+        "git:playlist_2002-02-15.html",
+        "recovered:playlist2-15-02.html"
+      ],
+      "note": "All 2 sources match at 0 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-03-01",
+      "type": "same_broadcast",
+      "date": "2002-03-01",
+      "sources": [
+        "git:playlist_2002-03-01.html",
+        "recovered:playlist3-1-02.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-03-15",
+      "type": "same_broadcast",
+      "date": "2002-03-15",
+      "sources": [
+        "git:playlist_2002-03-15.html",
+        "recovered:playlist3-15-02.html"
+      ],
+      "note": "All 2 sources match at 32 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-03-29",
+      "type": "same_broadcast",
+      "date": "2002-03-29",
+      "sources": [
+        "git:playlist_2002-03-29.html",
+        "recovered:playlist3-29-02.html"
+      ],
+      "note": "All 2 sources match at 50 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-04-26",
+      "type": "same_broadcast",
+      "date": "2002-04-26",
+      "sources": [
+        "git:playlist_2002-04-26.html",
+        "recovered:playlist4-26-02.html"
+      ],
+      "note": "All 2 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-05-10",
+      "type": "same_broadcast",
+      "date": "2002-05-10",
+      "sources": [
+        "git:playlist_2002-05-10.html",
+        "recovered:playlist5-10-02.html"
+      ],
+      "note": "All 2 sources match at 34 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-05-24",
+      "type": "same_broadcast",
+      "date": "2002-05-24",
+      "sources": [
+        "git:playlist_2002-05-24.html",
+        "recovered:playlist5-24-02.html"
+      ],
+      "note": "All 2 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-06-07",
+      "type": "same_broadcast",
+      "date": "2002-06-07",
+      "sources": [
+        "git:playlist_2002-06-07.html",
+        "recovered:playlist6-7-02.html"
+      ],
+      "note": "All 2 sources match at 31 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-06-21",
+      "type": "same_broadcast",
+      "date": "2002-06-21",
+      "sources": [
+        "git:playlist_2002-06-21.html",
+        "recovered:playlist6-21-02.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-07-05",
+      "type": "same_broadcast",
+      "date": "2002-07-05",
+      "sources": [
+        "git:playlist_2002-07-05.html",
+        "recovered:playlist7-5-02.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-07-19",
+      "type": "same_broadcast",
+      "date": "2002-07-19",
+      "sources": [
+        "git:playlist_2002-07-19.html",
+        "recovered:playlist7-19-02.html"
+      ],
+      "note": "All 2 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-08-02",
+      "type": "same_broadcast",
+      "date": "2002-08-02",
+      "sources": [
+        "git:playlist_2002-08-02.html",
+        "recovered:playlist8-2-02.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-08-16",
+      "type": "same_broadcast",
+      "date": "2002-08-16",
+      "sources": [
+        "git:playlist_2002-08-16.html",
+        "recovered:playlist8-16-02.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-08-30",
+      "type": "same_broadcast",
+      "date": "2002-08-30",
+      "sources": [
+        "git:playlist_2002-08-30.html",
+        "recovered:playlist8-30-02.html"
+      ],
+      "note": "All 2 sources match at 34 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-09-13",
+      "type": "same_broadcast",
+      "date": "2002-09-13",
+      "sources": [
+        "git:playlist_2002-09-13.html",
+        "recovered:playlist9-13-02.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-10-11",
+      "type": "same_broadcast",
+      "date": "2002-10-11",
+      "sources": [
+        "git:playlist_2002-10-11.html",
+        "recovered:playlist10-11-02.html"
+      ],
+      "note": "All 2 sources match at 33 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-10-25",
+      "type": "same_broadcast",
+      "date": "2002-10-25",
+      "sources": [
+        "git:playlist_2002-10-25.html",
+        "recovered:playlist10-25-02.html"
+      ],
+      "note": "All 2 sources match at 36 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-11-01",
+      "type": "same_broadcast",
+      "date": "2002-11-01",
+      "sources": [
+        "git:playlist_2002-11-01.html",
+        "recovered:playlist11-1-02.html"
+      ],
+      "note": "All 2 sources match at 36 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-11-15",
+      "type": "same_broadcast",
+      "date": "2002-11-15",
+      "sources": [
+        "git:playlist_2002-11-15.html",
+        "recovered:playlist11-15-02.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-11-19",
+      "type": "same_broadcast",
+      "date": "2002-11-19",
+      "sources": [
+        "git:playlist_2002-11-19.html",
+        "recovered:playlist11-19-02.html"
+      ],
+      "note": "All 2 sources match at 38 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-11-22",
+      "type": "same_broadcast",
+      "date": "2002-11-22",
+      "sources": [
+        "git:playlist_2002-11-22.html",
+        "recovered:playlist11-22-02.html"
+      ],
+      "note": "All 2 sources match at 38 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-12-06",
+      "type": "same_broadcast",
+      "date": "2002-12-06",
+      "sources": [
+        "git:playlist_2002-12-06.html",
+        "recovered:playlist12-6-02.html"
+      ],
+      "note": "All 2 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2002-12-20",
+      "type": "same_broadcast",
+      "date": "2002-12-20",
+      "sources": [
+        "git:playlist_2002-12-20.html",
+        "recovered:playlist12-20-02.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-01-03",
+      "type": "same_broadcast",
+      "date": "2003-01-03",
+      "sources": [
+        "git:playlist_2003-01-03.html",
+        "recovered:playlist1-3-03.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-01-17",
+      "type": "same_broadcast",
+      "date": "2003-01-17",
+      "sources": [
+        "git:playlist_2003-01-17.html",
+        "recovered:playlist1-17-03.html"
+      ],
+      "note": "All 2 sources match at 36 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-01-31",
+      "type": "same_broadcast",
+      "date": "2003-01-31",
+      "sources": [
+        "git:playlist_2003-01-31.html",
+        "recovered:playlist1-31-03.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-02-14",
+      "type": "same_broadcast",
+      "date": "2003-02-14",
+      "sources": [
+        "git:playlist_2003-02-14.html",
+        "recovered:playlist2-14-03.html"
+      ],
+      "note": "All 2 sources match at 0 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-02-28",
+      "type": "same_broadcast",
+      "date": "2003-02-28",
+      "sources": [
+        "git:playlist_2003-02-28.html",
+        "recovered:playlist2-28-03.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-03-14",
+      "type": "same_broadcast",
+      "date": "2003-03-14",
+      "sources": [
+        "git:playlist_2003-03-14.html",
+        "recovered:playlist3-14-03.html"
+      ],
+      "note": "All 2 sources match at 36 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-03-28",
+      "type": "same_broadcast",
+      "date": "2003-03-28",
+      "sources": [
+        "git:playlist_2003-03-28.html",
+        "recovered:playlist3-28-03.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-04-11",
+      "type": "same_broadcast",
+      "date": "2003-04-11",
+      "sources": [
+        "git:playlist_2003-04-11.html",
+        "raw:rawdone/41103",
+        "recovered:playlist4-11-03.html"
+      ],
+      "note": "All 3 sources match at 38 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-04-25",
+      "type": "same_broadcast",
+      "date": "2003-04-25",
+      "sources": [
+        "git:playlist_2003-04-25.html",
+        "raw:rawdone/42503",
+        "recovered:playlist4-25-03.html"
+      ],
+      "note": "All 3 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-05-09",
+      "type": "same_broadcast",
+      "date": "2003-05-09",
+      "sources": [
+        "git:playlist_2003-05-09.html",
+        "raw:rawdone/50903",
+        "recovered:playlist5-9-03.html"
+      ],
+      "note": "All 3 sources match at 38 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-05-23",
+      "type": "same_broadcast",
+      "date": "2003-05-23",
+      "sources": [
+        "git:playlist_2003-05-23.html",
+        "raw:rawdone/52305",
+        "recovered:playlist5-23-03.html"
+      ],
+      "note": "All 3 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-05-30",
+      "type": "same_broadcast",
+      "date": "2003-05-30",
+      "sources": [
+        "git:playlist_2003-05-30.html",
+        "raw:rawdone/53003",
+        "recovered:playlist5-30-03.html"
+      ],
+      "note": "All 3 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-06-13",
+      "type": "same_broadcast",
+      "date": "2003-06-13",
+      "sources": [
+        "git:playlist_2003-06-13.html",
+        "raw:rawdone/613",
+        "recovered:playlist6-13-03.html"
+      ],
+      "note": "All 3 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-06-20",
+      "type": "same_broadcast",
+      "date": "2003-06-20",
+      "sources": [
+        "git:playlist_2003-06-20.html",
+        "raw:rawdone/62003",
+        "recovered:playlist6-20-03.html"
+      ],
+      "note": "All 3 sources match at 42 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-06-27",
+      "type": "same_broadcast",
+      "date": "2003-06-27",
+      "sources": [
+        "git:playlist_2003-06-27.html",
+        "raw:rawdone/62703",
+        "recovered:playlist6-27-03.html"
+      ],
+      "note": "All 3 sources match at 45 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-07-04",
+      "type": "same_broadcast",
+      "date": "2003-07-04",
+      "sources": [
+        "git:playlist_2003-07-04.html",
+        "raw:rawdone/70403",
+        "recovered:playlist7-4-03.html"
+      ],
+      "note": "All 3 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-07-11",
+      "type": "same_broadcast",
+      "date": "2003-07-11",
+      "sources": [
+        "git:playlist_2003-07-11.html",
+        "raw:rawdone/71103",
+        "recovered:playlist7-11-03.html"
+      ],
+      "note": "All 3 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-07-18",
+      "type": "same_broadcast",
+      "date": "2003-07-18",
+      "sources": [
+        "git:playlist_2003-07-18.html",
+        "raw:rawdone/71803",
+        "recovered:playlist7-18-03.html"
+      ],
+      "note": "All 3 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-07-25",
+      "type": "same_broadcast",
+      "date": "2003-07-25",
+      "sources": [
+        "git:playlist_2003-07-25.html",
+        "raw:rawdone/72503",
+        "recovered:playlist7-25-03.html"
+      ],
+      "note": "All 3 sources match at 48 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-08-08",
+      "type": "same_broadcast",
+      "date": "2003-08-08",
+      "sources": [
+        "git:playlist_2003-08-08.html",
+        "raw:rawdone/8803",
+        "recovered:playlist8-8-03.html"
+      ],
+      "note": "All 3 sources match at 38 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-08-15",
+      "type": "same_broadcast",
+      "date": "2003-08-15",
+      "sources": [
+        "git:playlist_2003-08-15.html",
+        "raw:rawdone/81503",
+        "recovered:playlist8-15-03.html"
+      ],
+      "note": "All 3 sources match at 44 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-08-22",
+      "type": "same_broadcast",
+      "date": "2003-08-22",
+      "sources": [
+        "git:playlist_2003-08-22.html",
+        "raw:rawdone/82203",
+        "recovered:playlist8-22-03.html"
+      ],
+      "note": "All 3 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-08-29",
+      "type": "same_broadcast",
+      "date": "2003-08-29",
+      "sources": [
+        "git:playlist_2003-08-29.html",
+        "raw:rawdone/82903",
+        "recovered:playlist8-29-03.html"
+      ],
+      "note": "All 3 sources match at 38 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-09-05",
+      "type": "same_broadcast",
+      "date": "2003-09-05",
+      "sources": [
+        "git:playlist_2003-09-05.html",
+        "raw:rawdone/9503",
+        "recovered:playlist9-5-03.html"
+      ],
+      "note": "All 3 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-09-12",
+      "type": "same_broadcast",
+      "date": "2003-09-12",
+      "sources": [
+        "git:playlist_2003-09-12.html",
+        "raw:rawdone/91203",
+        "recovered:playlist9-12-03.html"
+      ],
+      "note": "All 3 sources match at 44 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-09-19",
+      "type": "same_broadcast",
+      "date": "2003-09-19",
+      "sources": [
+        "git:playlist_2003-09-19.html",
+        "raw:rawdone/91903",
+        "recovered:playlist9-19-03.html"
+      ],
+      "note": "All 3 sources match at 36 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-10-03",
+      "type": "same_broadcast",
+      "date": "2003-10-03",
+      "sources": [
+        "git:playlist_2003-10-03.html",
+        "recovered:playlist10-3-03.html"
+      ],
+      "note": "All 2 sources match at 34 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-10-10",
+      "type": "same_broadcast",
+      "date": "2003-10-10",
+      "sources": [
+        "git:playlist_2003-10-10.html",
+        "recovered:playlist10-10-03.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-10-17",
+      "type": "same_broadcast",
+      "date": "2003-10-17",
+      "sources": [
+        "git:playlist_2003-10-17.html",
+        "recovered:playlist10-17-03.html"
+      ],
+      "note": "All 2 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-10-24",
+      "type": "same_broadcast",
+      "date": "2003-10-24",
+      "sources": [
+        "git:playlist_2003-10-24.html",
+        "recovered:playlist10-24-03.html"
+      ],
+      "note": "All 2 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-11-07",
+      "type": "same_broadcast",
+      "date": "2003-11-07",
+      "sources": [
+        "git:playlist_2003-11-07.html",
+        "recovered:playlist11-7-03.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-11-14",
+      "type": "same_broadcast",
+      "date": "2003-11-14",
+      "sources": [
+        "git:playlist_2003-11-14.html",
+        "recovered:playlist11-14-03.html"
+      ],
+      "note": "All 2 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-11-21",
+      "type": "same_broadcast",
+      "date": "2003-11-21",
+      "sources": [
+        "git:playlist_2003-11-21.html",
+        "recovered:playlist11-21-03.html"
+      ],
+      "note": "All 2 sources match at 42 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-11-28",
+      "type": "same_broadcast",
+      "date": "2003-11-28",
+      "sources": [
+        "git:playlist_2003-11-28.html",
+        "recovered:playlist11-28-03.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-12-05",
+      "type": "same_broadcast",
+      "date": "2003-12-05",
+      "sources": [
+        "git:playlist_2003-12-05.html",
+        "recovered:playlist12-5-03.html"
+      ],
+      "note": "All 2 sources match at 44 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-12-12",
+      "type": "same_broadcast",
+      "date": "2003-12-12",
+      "sources": [
+        "git:playlist_2003-12-12.html",
+        "recovered:playlist12-12-03.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2003-12-19",
+      "type": "same_broadcast",
+      "date": "2003-12-19",
+      "sources": [
+        "git:playlist_2003-12-19.html",
+        "recovered:playlist12-19-03.html"
+      ],
+      "note": "All 2 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-01-02",
+      "type": "same_broadcast",
+      "date": "2004-01-02",
+      "sources": [
+        "git:playlist_2004-01-02.html",
+        "recovered:playlist1-2-04.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-01-09",
+      "type": "same_broadcast",
+      "date": "2004-01-09",
+      "sources": [
+        "git:playlist_2004-01-09.html",
+        "recovered:playlist1-9-04.html"
+      ],
+      "note": "All 2 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-01-16",
+      "type": "same_broadcast",
+      "date": "2004-01-16",
+      "sources": [
+        "git:playlist_2004-01-16.html",
+        "raw:rawdone/116",
+        "recovered:playlist1-16-04.html"
+      ],
+      "note": "All 3 sources match at 38 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-01-23",
+      "type": "same_broadcast",
+      "date": "2004-01-23",
+      "sources": [
+        "git:playlist_2004-01-23.html",
+        "raw:rawdone/123",
+        "recovered:playlist1-23-04.html"
+      ],
+      "note": "All 3 sources match at 42 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-01-30",
+      "type": "same_broadcast",
+      "date": "2004-01-30",
+      "sources": [
+        "git:playlist_2004-01-30.html",
+        "raw:rawdone/130",
+        "recovered:playlist1-30-04.html"
+      ],
+      "note": "All 3 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-02-07",
+      "type": "same_broadcast",
+      "date": "2004-02-07",
+      "sources": [
+        "git:playlist_2004-02-06.html",
+        "raw:rawdone/27",
+        "recovered:playlist2-6-04.html"
+      ],
+      "note": "All 3 sources match at 43 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-02-13",
+      "type": "same_broadcast",
+      "date": "2004-02-13",
+      "sources": [
+        "git:playlist_2004-02-13.html",
+        "raw:rawdone/213",
+        "recovered:playlist2-13-04.html"
+      ],
+      "note": "All 3 sources match at 45 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-02-20",
+      "type": "same_broadcast",
+      "date": "2004-02-20",
+      "sources": [
+        "git:playlist_2004-02-20.html",
+        "raw:rawdone/220",
+        "recovered:playlist2-20-04.html"
+      ],
+      "note": "All 3 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-02-27",
+      "type": "same_broadcast",
+      "date": "2004-02-27",
+      "sources": [
+        "git:playlist_2004-02-27.html",
+        "raw:rawdone/22704",
+        "recovered:playlist2-27-04.html"
+      ],
+      "note": "All 3 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-03-05",
+      "type": "same_broadcast",
+      "date": "2004-03-05",
+      "sources": [
+        "git:playlist_2004-03-05.html",
+        "raw:rawdone/3504",
+        "recovered:playlist3-5-04.html"
+      ],
+      "note": "All 3 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-03-12",
+      "type": "same_broadcast",
+      "date": "2004-03-12",
+      "sources": [
+        "git:playlist_2004-03-12.html",
+        "raw:rawdone/31204",
+        "recovered:playlist3-12-04.html"
+      ],
+      "note": "All 3 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-03-26",
+      "type": "same_broadcast",
+      "date": "2004-03-26",
+      "sources": [
+        "git:playlist_2004-03-26.html",
+        "raw:rawdone/32604",
+        "recovered:playlist3-26-04.html"
+      ],
+      "note": "All 3 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-04-02",
+      "type": "same_broadcast",
+      "date": "2004-04-02",
+      "sources": [
+        "git:playlist_2004-04-02.html",
+        "raw:rawdone/4204",
+        "recovered:playlist4-2-04.html"
+      ],
+      "note": "All 3 sources match at 38 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-04-09",
+      "type": "same_broadcast",
+      "date": "2004-04-09",
+      "sources": [
+        "git:playlist_2004-04-09.html",
+        "raw:rawdone/4904",
+        "recovered:playlist4-9-04.html"
+      ],
+      "note": "All 3 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-04-23",
+      "type": "same_broadcast",
+      "date": "2004-04-23",
+      "sources": [
+        "git:playlist_2004-04-23.html",
+        "raw:rawdone/42304",
+        "recovered:playlist4-23-04.html"
+      ],
+      "note": "All 3 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-04-30",
+      "type": "same_broadcast",
+      "date": "2004-04-30",
+      "sources": [
+        "git:playlist_2004-04-30.html",
+        "raw:rawdone/43004",
+        "recovered:playlist4-30-04.html"
+      ],
+      "note": "All 3 sources match at 34 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-05-07",
+      "type": "same_broadcast",
+      "date": "2004-05-07",
+      "sources": [
+        "git:playlist_2004-05-07.html",
+        "raw:rawdone/5704",
+        "recovered:playlist5-7-04.html"
+      ],
+      "note": "All 3 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-05-14",
+      "type": "same_broadcast",
+      "date": "2004-05-14",
+      "sources": [
+        "git:playlist_2004-05-14.html",
+        "raw:rawdone/51404",
+        "recovered:playlist5-14-04.html"
+      ],
+      "note": "All 3 sources match at 39 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-05-21",
+      "type": "same_broadcast",
+      "date": "2004-05-21",
+      "sources": [
+        "git:playlist_2004-05-21.html",
+        "raw:rawdone/52104",
+        "recovered:playlist5-21-04.html"
+      ],
+      "note": "All 3 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-05-28",
+      "type": "same_broadcast",
+      "date": "2004-05-28",
+      "sources": [
+        "git:playlist_2004-05-28.html",
+        "raw:rawdone/52804",
+        "recovered:playlist5-28-04.html"
+      ],
+      "note": "All 3 sources match at 34 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-06-04",
+      "type": "same_broadcast",
+      "date": "2004-06-04",
+      "sources": [
+        "git:playlist_2004-06-04.html",
+        "raw:rawdone/6404",
+        "recovered:playlist6-4-04.html"
+      ],
+      "note": "All 3 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-06-11",
+      "type": "same_broadcast",
+      "date": "2004-06-11",
+      "sources": [
+        "git:playlist_2004-06-11.html",
+        "recovered:playlist6-11-04.html"
+      ],
+      "note": "All 2 sources match at 40 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-06-18",
+      "type": "same_broadcast",
+      "date": "2004-06-18",
+      "sources": [
+        "git:playlist_2004-06-18.html",
+        "recovered:playlist6-18-04.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-06-25",
+      "type": "same_broadcast",
+      "date": "2004-06-25",
+      "sources": [
+        "git:playlist_2004-06-25.html",
+        "recovered:playlist6-25-04.html"
+      ],
+      "note": "All 2 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-07-09",
+      "type": "same_broadcast",
+      "date": "2004-07-09",
+      "sources": [
+        "git:playlist_2004-07-09.html",
+        "recovered:playlist7-9-04.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-07-16",
+      "type": "same_broadcast",
+      "date": "2004-07-16",
+      "sources": [
+        "git:playlist_2004-07-16.html",
+        "recovered:playlist7-16-04.html"
+      ],
+      "note": "All 2 sources match at 33 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-07-23",
+      "type": "same_broadcast",
+      "date": "2004-07-23",
+      "sources": [
+        "git:playlist_2004-07-23.html",
+        "recovered:playlist7-23-04.html"
+      ],
+      "note": "All 2 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-07-30",
+      "type": "same_broadcast",
+      "date": "2004-07-30",
+      "sources": [
+        "git:playlist_2004-07-30.html",
+        "recovered:playlist7-30-04.html"
+      ],
+      "note": "All 2 sources match at 41 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-08-06",
+      "type": "same_broadcast",
+      "date": "2004-08-06",
+      "sources": [
+        "git:playlist_2004-08-06.html",
+        "recovered:playlist8-6-04.html"
+      ],
+      "note": "All 2 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2004-12-17",
+      "type": "same_broadcast",
+      "date": "2004-12-17",
+      "sources": [
+        "git:playlist_2004-12-17.html",
+        "raw:121704"
+      ],
+      "note": "All 2 sources match at 37 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2005-02-04",
+      "type": "same_broadcast",
+      "date": "2005-02-04",
+      "sources": [
+        "git:playlist_2005-02-04.html",
+        "raw:2405",
+        "recovered:rename/playlist_2005-02-04.html"
+      ],
+      "note": "All 3 sources match at 33 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2005-03-04",
+      "type": "same_broadcast",
+      "date": "2005-03-04",
+      "sources": [
+        "git:playlist_2005-03-04.html",
+        "raw:3405",
+        "recovered:rename/playlist_2005-03-04.html"
+      ],
+      "note": "All 3 sources match at 34 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2005-04-08",
+      "type": "same_broadcast",
+      "date": "2005-04-08",
+      "sources": [
+        "git:playlist_2005-04-08.html",
+        "raw:4805",
+        "recovered:rename/playlist_2005-04-08.html"
+      ],
+      "note": "All 3 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2005-05-06",
+      "type": "same_broadcast",
+      "date": "2005-05-06",
+      "sources": [
+        "git:playlist_2005-05-06.html",
+        "raw:5605",
+        "recovered:rename/playlist_2005-05-06.html"
+      ],
+      "note": "All 3 sources match at 35 tracks by extracted artist, title, and album. Source-specific HTML and other metadata are retained separately."
+    },
+    {
+      "id": "broadcast-2001-10-13",
+      "type": "single_source",
+      "date": "2001-10-13",
+      "sources": [
+        "recovered:playlist10-13-01.html"
+      ],
+      "note": "Only surviving source located. The recovered HTML table closes normally after five tracks; no evidence of truncation. The reason for the unusually short playlist is unknown."
+    }
+  ]
+}

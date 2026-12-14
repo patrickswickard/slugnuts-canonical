@@ -1,0 +1,330 @@
+SHOWROOM LUGNUTS — SOURCE COMPARISON
+========================================================================
+
+Comparison uses exact extracted field values.
+Records with multiple sources on a date are not automatically paired.
+
+RAW: 54 records, 52 distinct dates
+RECOVERED: 140 records, 134 distinct dates
+GIT: 135 records, 134 distinct dates
+
+ALL COLLECTIONS: 135 distinct dates
+
+DATE COVERAGE
+------------------------------------------------------------------------
+2000-06-29: RECOVERED, GIT
+2000-10-13: RECOVERED, GIT
+2000-10-18: RECOVERED, GIT
+2000-10-27: RECOVERED, GIT
+2000-11-24: RECOVERED, GIT
+2000-12-01: RECOVERED, GIT
+2000-12-15: RECOVERED, GIT
+2001-01-05: RECOVERED, GIT
+2001-01-19: RECOVERED, GIT
+2001-02-02: RECOVERED, GIT
+2001-02-09: RECOVERED, GIT
+2001-02-23: RECOVERED, GIT
+2001-03-09: RECOVERED, GIT
+2001-03-23: RECOVERED, GIT
+2001-04-06: RECOVERED, GIT
+2001-04-20: RECOVERED, GIT
+2001-05-04: RECOVERED, GIT
+2001-05-18: RECOVERED, GIT
+2001-06-01: RECOVERED, GIT
+2001-06-15: RECOVERED, GIT
+2001-07-20: RECOVERED, GIT
+2001-07-27: RECOVERED, GIT
+2001-08-03: RECOVERED, GIT
+2001-08-17: RECOVERED, GIT
+2001-10-13: RECOVERED
+2001-10-19: RECOVERED, GIT
+2001-11-02: RECOVERED, GIT
+2001-11-10: RECOVERED, GIT
+2001-12-21: RECOVERED, GIT
+2002-01-04: RECOVERED, GIT
+2002-01-18: RECOVERED, GIT
+2002-02-01: RECOVERED, GIT
+2002-02-15: RECOVERED, GIT
+2002-03-01: RECOVERED, GIT
+2002-03-15: RECOVERED, GIT
+2002-03-29: RECOVERED, GIT
+2002-04-26: RECOVERED, GIT
+2002-05-10: RECOVERED, GIT
+2002-05-24: RECOVERED, GIT
+2002-06-07: RECOVERED, GIT
+2002-06-21: RECOVERED, GIT
+2002-07-05: RECOVERED, GIT
+2002-07-19: RECOVERED, GIT
+2002-08-02: RECOVERED, GIT
+2002-08-16: RECOVERED, GIT
+2002-08-30: RECOVERED, GIT
+2002-09-13: RECOVERED, GIT
+2002-10-11: RECOVERED, GIT
+2002-10-25: RECOVERED, GIT
+2002-11-01: RECOVERED, GIT
+2002-11-15: RECOVERED, GIT
+2002-11-19: RECOVERED, GIT
+2002-11-22: RECOVERED, GIT
+2002-12-06: RECOVERED, GIT
+2002-12-20: RECOVERED, GIT
+2003-01-03: RECOVERED, GIT
+2003-01-17: RECOVERED, GIT
+2003-01-31: RECOVERED, GIT
+2003-02-14: RECOVERED, GIT
+2003-02-28: RECOVERED, GIT
+2003-03-14: RECOVERED, GIT
+2003-03-28: RECOVERED, GIT
+2003-10-03: RECOVERED, GIT
+2003-10-10: RECOVERED, GIT
+2003-10-17: RECOVERED, GIT
+2003-10-24: RECOVERED, GIT
+2003-11-07: RECOVERED, GIT
+2003-11-14: RECOVERED, GIT
+2003-11-21: RECOVERED, GIT
+2003-11-28: RECOVERED, GIT
+2003-12-05: RECOVERED, GIT
+2003-12-12: RECOVERED, GIT
+2003-12-19: RECOVERED, GIT
+2004-01-02: RECOVERED, GIT
+2004-01-09: RECOVERED, GIT
+2004-06-11: RECOVERED, GIT
+2004-06-18: RECOVERED, GIT
+2004-06-25: RECOVERED, GIT
+2004-07-09: RECOVERED, GIT
+2004-07-16: RECOVERED, GIT
+2004-07-23: RECOVERED, GIT
+2004-07-30: RECOVERED, GIT
+2004-08-06: RECOVERED, GIT
+2004-12-17: RAW, GIT
+
+MULTIPLE SOURCE RECORDS
+------------------------------------------------------------------------
+2000-06-29 — RECOVERED:
+  playlist6-29-00.html (43 tracks)
+  playlist6-29-01.html (41 tracks)
+2003-09-26 — RAW:
+  rawdone/92603 (39 tracks)
+  rawdone/92603b (43 tracks)
+2003-09-26 — RECOVERED:
+  playlist9-26-03a.html (39 tracks)
+  playlist9-26-03b.html (43 tracks)
+2003-09-26 — GIT:
+  playlist_2003-09-26a.html (39 tracks)
+  playlist_2003-09-26b.html (43 tracks)
+2004-03-19 — RAW:
+  rawdone/31904 (38 tracks)
+  rawdone/31904] (13 tracks)
+2005-01-07 — RECOVERED:
+  playlist1-7-05.html (27 tracks)
+  rename/playlist_2005-01-07.html (27 tracks)
+2005-01-14 — RECOVERED:
+  playlist1-14-05.html (36 tracks)
+  rename/playlist_2005-01-14.html (36 tracks)
+2005-01-21 — RECOVERED:
+  playlist1-21-05.html (28 tracks)
+  rename/playlist_2005-01-21.html (28 tracks)
+2005-01-28 — RECOVERED:
+  playlist1-28-05.html (39 tracks)
+  rename/playlist_2005-01-28.html (39 tracks)
+
+SINGLE-RECORD DATE COMPARISONS
+------------------------------------------------------------------------
+
+2000-10-13: TRACK 29
+  RECOVERED:
+    artist: 'Motley Brass'
+    title: 'Beat on the Brat'
+    album: '-'
+  GIT:
+    artist: 'The Nutley Brass'
+    title: 'Beat on the Brat'
+    album: 'Ramones Songbook As Played By The Nutley Brass'
+
+2000-10-13: TRACK 41
+  RECOVERED:
+    artist: 'Roy Black'
+    title: 'Hello Dolly'
+    album: '-'
+  GIT:
+    artist: 'Roy Black'
+    title: 'Hello Dolly'
+    album: 'Roy Black'
+
+2001-11-10: TRACK 21
+  RECOVERED:
+    artist: "Screamin' Jay Hawkins"
+    title: 'Hearattack and Vine'
+    album: 'Black Music for White People'
+  GIT:
+    artist: "Screamin' Jay Hawkins"
+    title: 'Heart Attack and Vine'
+    album: 'Black Music for White People'
+
+2003-06-06: TRACK 28
+  RAW:
+    artist: 'MC Honky'
+    title: 'A Good Day to Be You'
+    album: <missing>
+  RECOVERED:
+    artist: 'MC Honky'
+    title: 'A Good Day to Be You'
+    album: ''
+  GIT:
+    artist: 'MC Honky'
+    title: 'A Good Day to Be You'
+    album: ''
+
+2003-06-06: TRACK 29
+  RAW:
+    artist: 'Deerhoof'
+    title: 'The Panda Song'
+    album: 'Apple O'
+  RECOVERED:
+    artist: 'The Panda Song'
+    title: 'Apple O'
+    album: ''
+  GIT:
+    artist: 'The Panda Song'
+    title: 'Apple O'
+    album: ''
+
+2003-06-06: TRACK 30
+  RAW:
+    artist: 'Toe 2000'
+    title: 'Stick'
+    album: 'S/T'
+  RECOVERED:
+    artist: 'Stick'
+    title: 'S/T'
+    album: ''
+  GIT:
+    artist: 'Stick'
+    title: 'S/T'
+    album: ''
+
+2003-06-06: TRACK 31
+  RAW:
+    artist: 'Technoheads'
+    title: 'I Want to Be a Hippie'
+    album: '-'
+  RECOVERED:
+    artist: 'I Want to Be a Hippie'
+    title: '-'
+    album: ''
+  GIT:
+    artist: 'I Want to Be a Hippie'
+    title: '-'
+    album: ''
+
+2003-06-06: TRACK 32
+  RAW:
+    artist: 'Atom'
+    title: 'Merzwalz'
+    album: 'Ikebana'
+  RECOVERED:
+    artist: 'Merzwalz'
+    title: 'Ikebana'
+    album: ''
+  GIT:
+    artist: 'Merzwalz'
+    title: 'Ikebana'
+    album: ''
+
+2003-06-06: TRACK 33
+  RAW:
+    artist: 'Young Gods'
+    title: 'Astronomic'
+    album: 'Second Nature'
+  RECOVERED:
+    artist: 'Astronomic'
+    title: 'Second Nature'
+    album: ''
+  GIT:
+    artist: 'Astronomic'
+    title: 'Second Nature'
+    album: ''
+
+2003-06-06: TRACK 34
+  RAW:
+    artist: 'Ghost Orchids'
+    title: 'A Hole in the Speaker'
+    album: 'The King Is Dead'
+  RECOVERED:
+    artist: 'A Hole in the Speaker'
+    title: 'The King Is Dead'
+    album: ''
+  GIT:
+    artist: 'A Hole in the Speaker'
+    title: 'The King Is Dead'
+    album: ''
+
+2003-06-06: TRACK 35
+  RAW:
+    artist: 'Ghost Orchids'
+    title: 'Fierce Child'
+    album: 'The King Is Dead'
+  RECOVERED:
+    artist: 'Fierce Child'
+    title: 'The King Is Dead'
+    album: ''
+  GIT:
+    artist: 'Fierce Child'
+    title: 'The King Is Dead'
+    album: ''
+
+2003-06-06: TRACK 36
+  RAW:
+    artist: '!!!'
+    title: 'Me and Giuliani Down by the Schoolyard'
+    album: 'Me and Giuliani Down by the Schoolyard'
+  RECOVERED:
+    artist: 'Me and Giuliani Down by the Schoolyard'
+    title: 'Me and Giuliani Down by the Schoolyard'
+    album: ''
+  GIT:
+    artist: 'Me and Giuliani Down by the Schoolyard'
+    title: 'Me and Giuliani Down by the Schoolyard'
+    album: ''
+
+2003-08-01: TRACK 39
+  RAW:
+    artist: 'Egyptian Lover'
+    title: 'I Need a Freak'
+    album: <missing>
+  RECOVERED:
+    artist: 'Egyptian Lover'
+    title: 'I Need a Freak'
+    album: ''
+  GIT:
+    artist: 'Egyptian Lover'
+    title: 'I Need a Freak'
+    album: ''
+
+2004-04-16: TRACK 1
+  RAW:
+    artist: 'Swickape/The Steamboat Washington Calliope'
+    title: 'Dwight and the Boat'
+    album: '-'
+  RECOVERED:
+    artist: 'Swickape/The Steamboat Washington Calliope'
+    title: 'Dwight and the Boat (courtesy of thingsihate.org'
+    album: '-'
+  GIT:
+    artist: 'Swickape/The Steamboat Washington Calliope'
+    title: 'Dwight and the Boat (courtesy of thingsihate.org'
+    album: '-'
+
+EXTRACTION ANOMALIES
+------------------------------------------------------------------------
+RAW rawdone/6603: incomplete track 28
+RAW rawdone/8103: incomplete track 39
+RECOVERED playlist10-18-00.html: empty table row 35
+RECOVERED playlist12-1-00.html: empty table row 42
+RECOVERED playlist5-10-02.html: empty table row 35
+RECOVERED playlist6-20-03.html: empty table row 43
+RECOVERED playlist7-11-03.html: empty table row 41
+GIT playlist_2000-10-18.html: empty table row 35
+GIT playlist_2000-12-01.html: empty table row 42
+GIT playlist_2002-05-10.html: empty table row 35
+GIT playlist_2003-06-20.html: empty table row 43
+GIT playlist_2003-07-11.html: empty table row 41

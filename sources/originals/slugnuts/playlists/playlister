@@ -1,0 +1,49 @@
+#! /usr/bin/perl
+print("Date? ");
+chomp($date = <>);
+$datetoo = $date;
+$datetoo =~ s/\//-/g;
+$filename = "playlist$datetoo.html";
+open(OUT,">$filename") or die "Can't open $filename:$!\n";
+
+print OUT "<HTML>\n";
+print OUT "<HEAD>\n";
+print OUT "<TITLE>Showroom Lugnuts Playlist $date</TITLE>\n";
+print OUT "</HEAD>\n";
+print OUT "<BODY>\n";
+print OUT "<H2>Showroom Lugnuts Playlist<P>\n";
+print OUT "$date</H2><P>\n";
+print OUT "</P>";
+print OUT "</P>";
+print OUT "<TABLE width = \"800\">\n";
+print OUT "<TR>";
+print OUT "<TD width = \"34%\">ARTIST</TD>\n";
+print OUT "<TD width = \"33%\">NAME OF SELECTION</TD>\n";
+print OUT "<TD width = \"33%\">NAME OF ALBUM</TD>\n";
+print OUT "<TR>";
+
+while(<>)  {
+print "Artist?  ";
+chomp($artist = <>);
+print "\n";
+print "Name of track?  ";
+chomp($title = <>);
+print "\n";
+print "Album?  ";
+chomp($album = <>);
+print "\n";
+print OUT "<TR>\n";
+print OUT "<TD>$artist</TD>\n";
+print OUT "<TD>$title</TD>\n";
+print OUT "<TD>$album</TD>\n";
+print OUT "</TR>\n\n";
+}
+print OUT "</TABLE>\n";
+print OUT "</BODY>\n";
+print OUT "<P>\n";
+print OUT "<P>\n";
+print OUT "<A HREF = \"http://swickape.dyndns.org:8888/slugnuts/\">Back
+to Showroom Lugnuts main page.</A>\n";
+ 
+
+close OUT;

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "description": "Editorial and historical annotations for the Showroom Lugnuts archive. These annotations interpret source records without modifying them.",
+  "annotations": [
+    {
+      "id": "correction-2000-10-13",
+      "date": "2000-10-13",
+      "category": "confirmed_correction",
+      "status": "confirmed_by_user",
+      "sources": [
+        "recovered:playlist10-13-00.html",
+        "git:playlist_2000-10-13.html"
+      ],
+      "details": [
+        {
+          "position": 29,
+          "recovered": [
+            "Motley Brass",
+            "Beat on the Brat",
+            "-"
+          ],
+          "git": [
+            "The Nutley Brass",
+            "Beat on the Brat",
+            "Ramones Songbook As Played By The Nutley Brass"
+          ]
+        },
+        {
+          "position": 41,
+          "recovered": [
+            "Roy Black",
+            "Hello Dolly",
+            "-"
+          ],
+          "git": [
+            "Roy Black",
+            "Hello Dolly",
+            "Roy Black"
+          ]
+        }
+      ],
+      "note": "The later Git version contains corrected artist and album details, confirmed as corrections to errors in the original transcription. Preserve both versions and treat the Git values as correct."
+    },
+    {
+      "id": "correction-2001-11-10",
+      "date": "2001-11-10",
+      "category": "confirmed_correction",
+      "status": "confirmed_by_user",
+      "sources": [
+        "recovered:playlist11-10-00.html",
+        "git:playlist_2000-11-10.html"
+      ],
+      "details": [
+        {
+          "position": 21,
+          "recovered": [
+            "Screamin' Jay Hawkins",
+            "Hearattack and Vine",
+            "Black Music for White People"
+          ],
+          "git": [
+            "Screamin' Jay Hawkins",
+            "Heart Attack and Vine",
+            "Black Music for White People"
+          ]
+        }
+      ],
+      "note": "The later Git version corrects a spelling error in the original transcription, as confirmed by the author. Preserve both versions and treat the Git value as correct."
+    },
+    {
+      "id": "publication-shift-2003-06-06",
+      "date": "2003-06-06",
+      "category": "publication_defect",
+      "status": "observed_and_explained",
+      "sources": [
+        "raw:rawdone/6603",
+        "recovered:playlist6-6-03.html",
+        "git:playlist_2003-06-06.html"
+      ],
+      "note": "The raw source has an incomplete MC Honky entry with no album. Its blank-line-delimited track blocks preserve the subsequent artist/title/album sequence. Both HTML versions publish shifted fields from the following entry onward. Preserve the published sequence and the raw reconstruction separately."
+    },
+    {
+      "id": "missing-album-2003-08-01",
+      "date": "2003-08-01",
+      "category": "incomplete_source_entry",
+      "status": "observed",
+      "sources": [
+        "raw:rawdone/8103",
+        "recovered:playlist8-1-03.html",
+        "git:playlist_2003-08-01.html"
+      ],
+      "note": "The Egyptian Lover entry has no album in the raw source. The HTML remains aligned; this is not a field-shift incident."
+    },
+    {
+      "id": "publication-addition-2004-04-16",
+      "date": "2004-04-16",
+      "category": "publication_edit",
+      "status": "unexplained",
+      "sources": [
+        "raw:rawdone/41604",
+        "recovered:playlist4-16-04.html",
+        "git:playlist_2004-04-16.html"
+      ],
+      "details": {
+        "raw_title": "Dwight and the Boat",
+        "published_title": "Dwight and the Boat (courtesy of thingsihate.org"
+      },
+      "note": "The parenthetical appears in both HTML versions as plain text, without a hyperlink. Its intent is unknown. Preserve both strings verbatim."
+    },
+    {
+      "id": "empty-table-rows",
+      "category": "markup_artifact",
+      "status": "observed",
+      "dates": [
+        "2000-10-18",
+        "2000-12-01",
+        "2002-05-10",
+        "2003-06-20",
+        "2003-07-11"
+      ],
+      "note": "Recovered HTML and Git pages contain one all-empty three-cell table row on each date. These are excluded from track arrays and retained as empty_rows metadata."
+    },
+    {
+      "id": "date-conflict-2000-06-29",
+      "date": "2000-06-29",
+      "category": "date_conflict",
+      "status": "partially_resolved",
+      "sources": [
+        "recovered:playlist6-29-00.html",
+        "recovered:playlist6-29-01.html",
+        "git:playlist_2001-06-29.html"
+      ],
+      "note": "The 41-track recovered page corresponds to the Git page dated 2001-06-29, despite its recovered filename and title claiming 6/29/00. The 43-track recovered page shares the same 41-track sequence but has two extra trailing rows. The broadcast log supports 2001-06-29 as the likely broadcast date. The identity and origin of the 43-track variant remain unresolved; preserve both recovered files and do not silently normalize their dates.",
+      "details": {
+        "recovered_41_track_page": "playlist6-29-01.html",
+        "git_41_track_page": "playlist_2001-06-29.html",
+        "recovered_43_track_page": "playlist6-29-00.html",
+        "relationship": "The recovered 41-track page and Git page have the same 41-track sequence. The 43-track recovered page shares that sequence but has two additional trailing rows: a Technoheads / bis / Girl Star entry and a partial row containing artist \"D\" with blank title and album.",
+        "broadcast_log": "The foov log contains a 2001-06-29 entry and no 2000-06-29 entry."
+      }
+    },
+    {
+      "id": "valentines-blank-publications",
+      "category": "intentional_blank_publication",
+      "status": "confirmed_by_user",
+      "dates": [
+        "2002-02-15",
+        "2003-02-14"
+      ],
+      "note": "These pages were intentionally published without track lists as playful, pointed Valentine's Day selections. Do not treat them as missing playlists or fill them from recollection. Later Git versions add Spotify embeds."
+    },
+    {
+      "id": "foov-broadcast-log",
+      "category": "separate_historical_artifact",
+      "status": "identified",
+      "sources": [
+        "raw:rawdone/foov"
+      ],
+      "note": "A chronological broadcast log covering October 2000 through March 2004, including special themes and substitutions. It is not a playlist and must not be assigned a playlist date from its first line."
+    },
+    {
+      "id": "fram-fragment",
+      "category": "separate_historical_artifact",
+      "status": "identified",
+      "sources": [
+        "raw:rawdone/fram"
+      ],
+      "note": "A separate fragment or note beginning 'waiting wondering i need a big reel for the back side'. It is not a playlist."
+    },
+    {
+      "id": "filename-date-2004-02-07",
+      "date": "2004-02-07",
+      "category": "filename_date_discrepancy",
+      "status": "confirmed_by_source_agreement",
+      "sources": [
+        "raw:rawdone/27",
+        "recovered:playlist2-6-04.html",
+        "git:playlist_2004-02-06.html"
+      ],
+      "note": "The Git filename gives 2004-02-06, but its page title and extracted date give 2004-02-07. The raw source manifest and extracted date, and the recovered page title and extracted date, also support 2004-02-07. The discrepancy is limited to the Git filename. Preserve the original filename."
+    }
+  ]
+}
